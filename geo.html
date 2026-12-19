@@ -1,0 +1,1974 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Géographie 1ère Bac — Fiches, Moules, Flashcards &amp; Quiz (FR / AR)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-paper: #f6f8f5;
+      --bg-surface: #ffffff;
+      --bg-subtle: #ebf0e8;
+      --ink-primary: #14221f;
+      --ink-secondary: #435550;
+      --ink-muted: #6b7d77;
+      --border-light: #dce3d7;
+      --accent-primary: #145349;
+      --accent-primary-soft: #eaf4f1;
+      --accent-copper: #b85d28;
+      --accent-copper-soft: #fdf3ec;
+      --accent-ocean: #1e5276;
+      --accent-ocean-soft: #edf4f8;
+      --accent-amber: #a16207;
+      --accent-amber-soft: #fef9e7;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-sm: 0 2px 8px rgba(20, 34, 31, 0.05);
+      --shadow-md: 0 10px 25px rgba(20, 34, 31, 0.09);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-paper);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .ar {
+      font-family: 'Cairo', 'Amiri', serif;
+      direction: rtl;
+      text-align: right;
+      line-height: 1.85;
+    }
+
+    .ar-title {
+      font-family: 'Amiri', 'Cairo', serif;
+      direction: rtl;
+      text-align: right;
+      font-weight: 700;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #0d362f 0%, #145349 55%, #1d6b5e 100%);
+      color: #fff;
+      padding: 2.25rem 1.25rem 2.85rem;
+      border-bottom: 4px solid #d4843e;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 22px 22px;
+      pointer-events: none;
+    }
+
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #f8fafc;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+    }
+
+    .badge-copper {
+      background: rgba(212, 132, 62, 0.28);
+      border-color: rgba(246, 185, 130, 0.55);
+      color: #ffedd5;
+    }
+
+    .header-grid {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 1.5rem;
+      align-items: end;
+    }
+
+    h1 {
+      font-size: clamp(1.65rem, 3.2vw, 2.45rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+
+    .header-sub {
+      color: #d1fae5;
+      font-size: 0.96rem;
+      max-width: 680px;
+    }
+
+    .header-ar-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1.15rem;
+      max-width: 400px;
+    }
+
+    .header-ar-box h2 {
+      font-size: 1.28rem;
+      color: #fed7aa;
+      margin-bottom: 0.25rem;
+    }
+
+    .header-ar-box p {
+      font-size: 0.9rem;
+      color: #ecfdf5;
+    }
+
+    /* Sticky Toolbar */
+    .toolbar-wrap {
+      max-width: 1160px;
+      margin: -1.5rem auto 1.5rem;
+      padding: 0 1.25rem;
+      position: sticky;
+      top: 0.65rem;
+      z-index: 50;
+    }
+
+    .toolbar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 0.7rem 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .nav-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 0.48rem 0.8rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .nav-btn:hover {
+      background: var(--bg-subtle);
+      color: var(--ink-primary);
+    }
+
+    .nav-btn.active {
+      background: var(--accent-primary);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(20, 83, 73, 0.24);
+    }
+
+    .controls-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .lang-group {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      padding: 0.22rem;
+      border-radius: 10px;
+      border: 1px solid var(--border-light);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.35rem 0.65rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: #fff;
+      color: var(--accent-primary);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+
+    .search-input {
+      border: 1px solid var(--border-light);
+      background: var(--bg-paper);
+      border-radius: 10px;
+      padding: 0.45rem 0.8rem;
+      font-size: 0.84rem;
+      font-family: inherit;
+      color: var(--ink-primary);
+      width: 205px;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 3px rgba(20, 83, 73, 0.12);
+      background: #fff;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 1.25rem 4rem;
+    }
+
+    .lesson-hero {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem 1.65rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 1.5rem;
+      border-left: 6px solid var(--accent-primary);
+    }
+
+    .lesson-hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .lesson-num {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 800;
+      color: var(--accent-copper);
+      margin-bottom: 0.25rem;
+    }
+
+    .lesson-title-fr {
+      font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+      font-weight: 800;
+      color: var(--ink-primary);
+      line-height: 1.25;
+    }
+
+    .lesson-title-ar {
+      font-size: clamp(1.3rem, 2.3vw, 1.8rem);
+      color: var(--accent-primary);
+      margin-top: 0.35rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border-light);
+      background: var(--bg-paper);
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-subtle);
+      color: var(--ink-primary);
+    }
+
+    .btn-outline.active {
+      background: var(--accent-copper);
+      color: #fff;
+      border-color: var(--accent-copper);
+    }
+
+    .idea-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      background: var(--bg-subtle);
+      padding: 1rem 1.15rem;
+      border-radius: var(--radius-md);
+      margin-bottom: 0.85rem;
+    }
+
+    .idea-label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .explain-banner {
+      background: var(--accent-primary-soft);
+      border: 1px solid rgba(20, 83, 73, 0.2);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1.1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+
+    /* Cards Grid & Split */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.35rem 1.45rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .card-title-row {
+      border-bottom: 1px solid var(--border-light);
+      padding-bottom: 0.65rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+
+    .card-title-fr {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--ink-primary);
+    }
+
+    .card-title-ar {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--accent-primary);
+    }
+
+    .card-hook {
+      background: var(--accent-amber-soft);
+      border: 1px solid rgba(161, 98, 7, 0.22);
+      border-radius: var(--radius-md);
+      padding: 0.7rem 0.95rem;
+      font-size: 0.86rem;
+      color: #713f12;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .subblock {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+    }
+
+    .subblock-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .subblock-head-fr { font-weight: 800; font-size: 0.94rem; color: var(--accent-copper); }
+    .subblock-head-ar { font-weight: 800; font-size: 1rem; color: var(--accent-primary); }
+
+    .bilingual-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      align-items: start;
+    }
+
+    .col-fr, .col-ar { font-size: 0.91rem; }
+
+    .col-fr {
+      border-right: 1px dashed var(--border-light);
+      padding-right: 0.9rem;
+    }
+
+    .col-ar { padding-left: 0.25rem; }
+
+    ul.clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.48rem;
+    }
+
+    ul.clean-list li {
+      position: relative;
+      padding-left: 1.05rem;
+    }
+
+    ul.clean-list li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--accent-copper);
+      font-weight: 800;
+    }
+
+    .ar ul.clean-list li {
+      padding-left: 0;
+      padding-right: 1.15rem;
+    }
+
+    .ar ul.clean-list li::before {
+      left: auto;
+      right: 0;
+    }
+
+    .date-pill {
+      display: inline-block;
+      background: var(--accent-amber-soft);
+      color: var(--accent-amber);
+      border: 1px solid rgba(161, 98, 7, 0.25);
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 0.05rem 0.45rem;
+      border-radius: 5px;
+    }
+
+    /* Recall Blur */
+    .recall-blur {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.2s ease;
+      cursor: pointer;
+    }
+    .recall-blur:hover,
+    .recall-blur.revealed {
+      filter: blur(0);
+    }
+
+    /* Causal Chain & Moules */
+    .chain-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.45rem 1.5rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 1.5rem;
+    }
+
+    .box-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .box-header h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--accent-primary);
+    }
+
+    .chain-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .chain-step {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 0.85rem;
+      align-items: center;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1rem;
+    }
+
+    .step-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      background: var(--accent-primary-soft);
+      color: var(--accent-primary);
+      margin-bottom: 0.3rem;
+    }
+
+    .chain-arrow {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--accent-copper);
+      text-align: center;
+      padding: 0 0.25rem;
+    }
+
+    .chain-connector-down {
+      text-align: center;
+      color: var(--accent-copper);
+      font-weight: 800;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      padding: 0.1rem 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      padding: 0.8rem 0.95rem;
+      border-bottom: 1px solid var(--border-light);
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: var(--accent-primary);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+
+    tr:nth-child(even) td { background: #fbfcfa; }
+
+    /* Trap Box */
+    .trap-box {
+      background: var(--accent-copper-soft);
+      border: 1px solid rgba(184, 93, 40, 0.28);
+      border-left: 5px solid var(--accent-copper);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .trap-title {
+      font-weight: 800;
+      color: var(--accent-copper);
+      font-size: 0.98rem;
+      margin-bottom: 0.65rem;
+    }
+
+    /* Flashcards */
+    .fc-wrap { max-width: 720px; margin: 0 auto; }
+
+    .fc-controls {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 0.9rem 1.1rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .filter-row { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+    .filter-pill {
+      border: 1px solid var(--border-light);
+      background: var(--bg-paper);
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.38rem 0.75rem;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .filter-pill.active {
+      background: var(--accent-primary);
+      color: #fff;
+      border-color: var(--accent-primary);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: var(--bg-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 1rem;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent-copper);
+      transition: width 0.3s ease;
+    }
+
+    .perspective-1000 { perspective: 1000px; }
+
+    .fc-card {
+      position: relative;
+      width: 100%;
+      min-height: 300px;
+      cursor: pointer;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+    }
+
+    .fc-card.flipped { transform: rotateY(180deg); }
+
+    .fc-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-md);
+    }
+
+    .fc-front {
+      background: var(--bg-surface);
+      border: 2px solid var(--border-light);
+    }
+
+    .fc-front.mastered { border-color: var(--accent-primary); }
+
+    .fc-back {
+      background: linear-gradient(135deg, #0d362f 0%, #145349 100%);
+      color: #fff;
+      border: 2px solid #1d6b5e;
+      transform: rotateY(180deg);
+    }
+
+    .fc-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 700;
+      opacity: 0.75;
+    }
+
+    .fc-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-top: 1.1rem;
+    }
+
+    .btn-primary {
+      background: var(--accent-primary);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 0.58rem 1.1rem;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover { opacity: 0.92; }
+
+    /* Quiz */
+    .quiz-wrap { max-width: 760px; margin: 0 auto; }
+
+    .quiz-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quiz-opt {
+      width: 100%;
+      text-align: left;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1.05rem;
+      cursor: pointer;
+      transition: all 0.15s;
+      font-family: inherit;
+    }
+
+    .quiz-opt:hover:not(:disabled) {
+      background: var(--bg-subtle);
+      border-color: var(--accent-primary);
+    }
+
+    .quiz-opt.correct {
+      background: var(--accent-primary-soft);
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 1px var(--accent-primary);
+    }
+
+    .quiz-opt.wrong {
+      background: var(--accent-copper-soft);
+      border-color: var(--accent-copper);
+      box-shadow: 0 0 0 1px var(--accent-copper);
+    }
+
+    .quiz-exp {
+      margin-top: 1rem;
+      background: var(--accent-ocean-soft);
+      border: 1px solid rgba(30, 82, 118, 0.2);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+    }
+
+    /* Language Visibility */
+    body.mode-fr .col-ar,
+    body.mode-fr .ar-only,
+    body.mode-fr .lesson-title-ar,
+    body.mode-fr .card-title-ar,
+    body.mode-fr .subblock-head-ar { display: none; }
+    body.mode-fr .bilingual-split { grid-template-columns: 1fr; }
+    body.mode-fr .col-fr { border-right: none; padding-right: 0; }
+
+    body.mode-ar .col-fr,
+    body.mode-ar .fr-only,
+    body.mode-ar .lesson-title-fr,
+    body.mode-ar .card-title-fr,
+    body.mode-ar .subblock-head-fr { display: none; }
+    body.mode-ar .bilingual-split { grid-template-columns: 1fr; }
+
+    .highlight-match {
+      background: #fde047;
+      color: #14221f;
+      border-radius: 3px;
+      padding: 0 2px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      z-index: 60;
+      background: var(--ink-primary);
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.65rem 1rem;
+      border-radius: 10px;
+      box-shadow: var(--shadow-md);
+      display: none;
+    }
+
+    @media (max-width: 820px) {
+      .header-grid { grid-template-columns: 1fr; }
+      .chain-step { grid-template-columns: 1fr; }
+      .chain-arrow { transform: rotate(90deg); }
+      .bilingual-split { grid-template-columns: 1fr; }
+      .col-fr {
+        border-right: none;
+        border-bottom: 1px dashed var(--border-light);
+        padding-right: 0;
+        padding-bottom: 0.85rem;
+      }
+      .search-input { width: 100%; }
+    }
+  </style>
+</head>
+<body class="mode-both">
+
+  <header>
+    <div class="header-inner">
+      <div class="badge-row">
+        <span class="badge badge-copper">1ère Bac Sciences • Programme Marocain</span>
+        <span class="badge">Géographie — Semestre 1 (4 Leçons)</span>
+        <span class="badge">Bilingue : Français &amp; العربية الفصحى</span>
+      </div>
+      <div class="header-grid">
+        <div>
+          <h1>Géographie — Fiches, Moules, Flashcards &amp; Quiz</h1>
+          <p class="header-sub">
+            Révision complète des 4 leçons du 1er semestre : résumés fidèles au programme marocain, schémas mentaux (moules) pour mémoriser vite, flashcards et quiz interactifs.
+          </p>
+        </div>
+        <div class="header-ar-box ar">
+          <h2 class="ar-title">مادة الجغرافيا — الأولى باكالوريا</h2>
+          <p>ملخصات مطابقة للمقرر المغربي، قوالب ذهنية للحفظ، بطاقات تفاعلية واختبارات للتحضير للفرض والامتحان الجهوي.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar-wrap">
+    <div class="toolbar">
+      <div class="nav-tabs" role="tablist">
+        <button class="nav-btn active" data-tab="lesson1">1. التنمية</button>
+        <button class="nav-btn" data-tab="lesson2">2. الموارد</button>
+        <button class="nav-btn" data-tab="lesson3">3. إعداد التراب</button>
+        <button class="nav-btn" data-tab="lesson4">4. المدن والأرياف</button>
+        <button class="nav-btn" data-tab="moules">Moules &amp; القوالب</button>
+        <button class="nav-btn" data-tab="flashcards">Flashcards</button>
+        <button class="nav-btn" data-tab="quiz">Quiz</button>
+      </div>
+
+      <div class="controls-right">
+        <div class="lang-group" title="Mode d'affichage des langues">
+          <button class="lang-btn active" data-lang="both">FR + AR</button>
+          <button class="lang-btn" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="ar">عربي</button>
+        </div>
+        <input type="search" id="searchInput" class="search-input" placeholder="Rechercher notion, chiffre..." />
+      </div>
+    </div>
+  </div>
+
+  <main id="app-view"></main>
+  <div id="toast" class="toast"></div>
+
+  <script>
+    // =========================================================================
+    // 1. CURRICULUM DATA (100% STRICTLY FROM THE 4 LESSON SHEETS)
+    // =========================================================================
+    const LESSONS = {
+      lesson1: {
+        id: 'lesson1',
+        numLabel: 'Leçon 1 • ذ. أحمد أيت أعلي',
+        titleFr: 'Le développement : approches et grandes divisions du monde',
+        titleAr: 'التنمية – المقاربات – التقسيمات الكبرى للعالم',
+        introFr: "Le développement est la base du progrès des sociétés ; plusieurs approches et indicateurs ont été utilisés et ont mis en évidence des disparités entre les pays du monde.",
+        introAr: 'تعتبر التنمية أساس تقدم المجتمعات وقد استعملت عدة مقاربات ومؤشرات خلصت إلى وجود تفاوتات بين بلدان العالم.',
+        explainFr: "Cette leçon pose les bases : comment définit-on le « développement » (التنمية), avec quels outils le mesure-t-on (PIB vs IDH), pourquoi le monde est divisé en Nord / Sud, et quelles théories expliquent cet écart.",
+        explainAr: 'الفكرة الأساسية: نتعرف على معنى التنمية، المؤشرات المعتمدة لقياسها (PIB و IDH)، تقسيم العالم إلى شمال وجنوب، والنظريات المفسرة لهذا التفاوت.',
+        sections: [
+          {
+            id: 'l1-concept',
+            titleFr: 'A. Concept de développement et ses variantes',
+            titleAr: '1. مفهوم التنمية وتنوعه',
+            hookFr: 'Moule : 1 idée générale (évolution radicale) + 2 variantes clés : Durable (مستدامة) et Humain (بشرية).',
+            hookAr: 'قالب الحفظ: تعريف عام (تطور جذري) + مفهومين أساسيين: التنمية المستدامة والتنمية البشرية.',
+            blocks: [
+              {
+                headFr: 'Évolution & types de développement',
+                headAr: 'تطور مفهوم التنمية وتنوع مفاهيمها',
+                fr: [
+                  '<strong>Évolution du concept :</strong> désigne l’évolution radicale que connaît un pays dans divers domaines. Apparu d’abord en économie (production), puis étendu au politique (démocratie).',
+                  '<strong>Développement durable :</strong> prend en compte les dimensions économique, sociale et environnementale pour satisfaire les besoins présents sans compromettre ceux des générations futures.',
+                  '<strong>Développement humain :</strong> ensemble des mesures visant à renforcer les capacités de l’individu pour améliorer son niveau de vie et sa situation sociale.'
+                ],
+                ar: [
+                  '<strong>تطور مفهوم التنمية :</strong> مفهوم عام يدل على التطور الجذري الذي يعرفه بلد معين في مختلف الميادين. برز بداية في الاقتصاد ثم انتقل إلى المجال السياسي (تطور الديمقراطية).',
+                  '<strong>التنمية المستدامة :</strong> تنمية تأخذ بعين الاعتبار الأبعاد الاقتصادية والاجتماعية والبيئية وتلبي حاجيات الأجيال الحاضرة دون تعريض حاجيات الأجيال المقبلة للخطر.',
+                  '<strong>التنمية البشرية :</strong> مجموع الإجراءات التي تسعى إلى دعم قدرات الفرد لتحسين مستوى معيشته وأوضاعه الاجتماعية.'
+                ]
+              }
+            ]
+          },
+          {
+            id: 'l1-approches',
+            titleFr: 'B. Les 7 approches du développement',
+            titleAr: '2. المقاربات / المداخل المعتمدة (7 مقاربات)',
+            hookFr: 'Moule : Éco - Démo - Social - Environnement - Éducation - Politique - Socio-éco (indice composite IDH).',
+            hookAr: '7 مقاربات مترابطة: اقتصادية، ديمغرافية، اجتماعية، بيئية، تعليمية، سياسية، وسوسيو-اقتصادية (مؤشر IDH).',
+            blocks: [
+              {
+                headFr: 'Approches économiques, démographiques et sociales',
+                headAr: 'المقاربات الاقتصادية والديمغرافية والاجتماعية',
+                fr: [
+                  '<strong>Économique :</strong> type et structure de l’économie / PIB / revenu par habitant.',
+                  '<strong>Démographique :</strong> natalité, mortalité, croissance démographique, espérance de vie, fécondité, transition démographique.',
+                  '<strong>Sociale :</strong> taux de pauvreté, analphabétisme, égalité des sexes, encadrement médical.'
+                ],
+                ar: [
+                  '<strong>مقاربة اقتصادية :</strong> نوع وبنية الاقتصاد / الناتج الداخلي الخام / معدل الدخل الفردي.',
+                  '<strong>مقاربة ديمغرافية :</strong> نسبة المواليد والوفيات / النمو السكاني / أمد الحياة / الخصوبة / الانتقال الديمغرافي.',
+                  '<strong>مقاربة اجتماعية :</strong> نسبة الفقر / نسبة الأمية / المساواة بين الجنسين / معدل التأطير الطبي.'
+                ]
+              },
+              {
+                headFr: 'Approches environnementale, éducative, politique & socio-éco',
+                headAr: 'المقاربات البيئية والتعليمية والسياسية والسوسيو-اقتصادية',
+                fr: [
+                  '<strong>Environnementale :</strong> respect des équilibres écologiques dans tout projet / développement durable.',
+                  '<strong>Éducative :</strong> taux d’alphabétisation des adultes / taux de scolarisation.',
+                  '<strong>Politique :</strong> développement politique, démocratie et droits de l’homme.',
+                  '<strong>Socio-économique :</strong> fusion d’indicateurs sociaux, économiques et culturels dans un indice composite (IDH).'
+                ],
+                ar: [
+                  '<strong>مقاربة بيئية :</strong> مراعاة التوازنات البيئية في أي مشروع تنموي / التنمية المستدامة.',
+                  '<strong>مقاربة تعليمية :</strong> نسبة تعليم الكبار / نسبة التمدرس.',
+                  '<strong>مقاربة سياسية :</strong> التنمية السياسية، تطور الديمقراطية وحقوق الإنسان.',
+                  '<strong>مقاربة سوسيو اقتصادية :</strong> دمج مؤشرات اجتماعية واقتصادية وثقافية في مؤشر تركيبي IDH.'
+                ]
+              }
+            ]
+          },
+          {
+            id: 'l1-divisions',
+            titleFr: 'C. Grandes divisions du monde (PIB & IDH)',
+            titleAr: '3. التقسيمات الكبرى للعالم (حسب PIB و IDH)',
+            hookFr: '2 indicateurs : PIB (4 niveaux) et IDH (ONU 1990 : Éducation + Vie + Santé) qui divise le monde en Nord (> 0,800) et Sud (< 0,800).',
+            hookAr: 'مؤشران: PIB (4 فئات) و IDH (الأمم المتحدة 1990: التعليم + العيش + الصحة) ويقسم العالم إلى شمال (> 0,800) وجنوب (< 0,800).',
+            blocks: [
+              {
+                headFr: 'Division selon le PIB (Produit Intérieur Brut)',
+                headAr: 'التقسيم حسب مؤشر التنمية الاقتصادية (PIB)',
+                fr: [
+                  '<strong>PIB :</strong> somme des biens et services produits par un pays dans les secteurs économiques.',
+                  '<strong>Revenu par habitant (PIB/hab) :</strong> quotient du PIB par la population totale.',
+                  '<strong>4 groupes :</strong> pays riches (Luxembourg, Norvège) • émergents à haut revenu (Corée du Sud, Koweït) • en développement à revenu moyen (Maroc, Tunisie) • pauvres à faible revenu (Comores, Tchad).'
+                ],
+                ar: [
+                  '<strong>PIB (الناتج الداخلي الإجمالي) :</strong> مجموع الخدمات والخيرات التي يحصل عليها بلد معين في القطاعات الاقتصادية.',
+                  '<strong>معدل الدخل الفردي (PIB/hab) :</strong> حاصل قسمة الناتج الداخلي على مجموع السكان.',
+                  '<strong>4 فئات :</strong> دول غنية (اللكسمبورغ، النرويج) • صاعدة بدخل مرتفع (كوريا الجنوبية، الكويت) • نامية بدخل متوسط (المغرب، تونس) • فقيرة بدخل ضعيف (جزر القمر، تشاد).'
+                ]
+              },
+              {
+                headFr: "Division selon l'IDH (ONU, depuis 1990)",
+                headAr: 'التقسيم حسب مؤشر التنمية البشرية (IDH - 1990)',
+                fr: [
+                  '<strong>3 composantes :</strong> Éducation (scolarisation/alphabétisation) + Niveau de vie (PIB/hab 100–40 000 $) + Santé (espérance de vie 25–85 ans).',
+                  '<strong>Pays du Nord (IDH > 0,800) :</strong> faible population, PIB et investissements élevés → Pays développés (Europe de l’Ouest, Amérique du Nord, Japon, Australie) + ex-pays socialistes (Russie, Europe de l’Est) + NPI (Corée du Sud, Taïwan, Singapour, Hong Kong).',
+                  '<strong>Pays du Sud (IDH moyen 0,500–0,799 ou faible < 0,500) :</strong> forte population, faible PIB → Puissances émergentes (Chine, Brésil, Inde) + économies de rente (Golfe, Algérie, Libye) + en développement (Maroc, Tunisie) + PMA (Afrique subsaharienne).'
+                ],
+                ar: [
+                  '<strong>مكوناته الثلاثة :</strong> التعليم (تمدرس الصغار وأمية الكبار) + العيش (حصة الفرد من PIB بين 100 و40.000 دولار) + الصحة (متوسط أمد الحياة بين 25 و85 سنة).',
+                  '<strong>دول الشمال (IDH > 0,800) :</strong> قلة السكان وارتفاع PIB والاستثمارات ← الدول المتقدمة (أوروبا الغربية، أمريكا الشمالية، اليابان، أستراليا) + دول اشتراكية تحولت لاقتصاد السوق (روسيا، أوروبا الشرقية) + الدول الصناعية الجديدة (كوريا الجنوبية، تايوان، سنغافورة، هونغ كونغ).',
+                  '<strong>دول الجنوب (متوسط 0,500–0,799 ومنخفض < 0,500) :</strong> ارتفاع السكان وانخفاض PIB ← القوى الصاعدة (الصين، البرازيل، الهند) + اقتصاد ريعي (الخليج، الجزائر، ليبيا) + سائرة في طريق النمو (المغرب، تونس) + الأقل نموا (إفريقيا جنوب الصحراء).'
+                ]
+              }
+            ]
+          },
+          {
+            id: 'l1-theories',
+            titleFr: 'D. Les 4 théories explicatives des écarts de développement',
+            titleAr: '4. النظريات المفسرة للتنمية بين بلدان العالم',
+            hookFr: '4 explications : Climat (Naturelle), Mentalités/Épargne (Libérale), Colonisation (Marxiste), Démographie > Économie (Interne).',
+            hookAr: '4 تفسيرات: المناخ (الطبيعي)، العقليات والادخار (الليبرالي)، الاستعمار (الماركسي)، النمو الديمغرافي السريع (الداخلي).',
+            blocks: [
+              {
+                headFr: 'Naturelle, Libérale, Marxiste & Interne',
+                headAr: 'الطبيعي، الليبرالي، الماركسي، والداخلي',
+                fr: [
+                  '<strong>Explication naturelle :</strong> attribue le sous-développement au climat (tempéré au Nord, chaud et sec au Sud).',
+                  '<strong>Explication libérale :</strong> mentalités conservatrices, faiblesse des investissements, de l’initiative privée et de l’épargne.',
+                  '<strong>Explication marxiste :</strong> relie les disparités à des facteurs externes comme le colonialisme.',
+                  '<strong>Explication interne :</strong> rapidité de la croissance démographique face à une faible croissance économique.'
+                ],
+                ar: [
+                  '<strong>التفسير الطبيعي :</strong> يحمل مسؤولية التخلف للمناخ (مناخ معتدل بالدول المتقدمة وحار جاف بالدول المتخلفة).',
+                  '<strong>التفسير الليبرالي :</strong> عقليات محافظة، ضعف الاستثمارات والمبادرة الحرة وضعف الادخار.',
+                  '<strong>التفسير الماركسي :</strong> يربط التفاوت بعوامل خارجية كالاستعمار.',
+                  '<strong>التفسير الداخلي :</strong> سرعة النمو الديمغرافي وضعف النمو الاقتصادي.'
+                ]
+              }
+            ]
+          }
+        ],
+        conclusionFr: "Conclusion : Les pays du Sud souffrent de problèmes économiques et sociaux qui les rendent faibles par rapport au Nord, nécessitant de réduire l'écart par un meilleur investissement des ressources naturelles et humaines et la coopération Sud-Sud.",
+        conclusionAr: 'خلاصة: تعاني دول الجنوب من مشاكل اقتصادية واجتماعية تجعلها ضعيفة على مستوى التنمية مقارنة بدول الشمال، مما يستدعي بذل جهود لتقليص الهوة عن طريق استثمار أفضل للموارد الطبيعية والبشرية وتعزيز تعاون جنوب-جنوب.'
+      },
+
+      lesson2: {
+        id: 'lesson2',
+        numLabel: 'Leçon 2 • ذ. أحمد أيت أعلي',
+        titleFr: "L'espace marocain : ressources naturelles et humaines",
+        titleAr: 'المجال المغربي: الموارد الطبيعية والبشرية',
+        introFr: "Le Maroc dispose de ressources naturelles et humaines variées qui nécessitent une gestion et une exploitation rationnelles pour garantir un développement durable. Quelle est la situation de ces ressources ? Et quelles sont leurs méthodes de gestion ?",
+        introAr: 'يتوفر المغرب على موارد طبيعية وبشرية متنوعة تحتاج إلى التدبير والاستغلال المعقلن لضمان تنمية مستدامة، فما وضعية هذه الموارد؟ وما أساليب تدبيرها؟',
+        explainFr: "Leçon 100 % symétrique : 5 Ressources Naturelles (Eau, Sol, Forêt, Mer, Mines/Énergie) suivent toutes le moule [État + Facteurs -> Gestion Technique / Juridique / Sensibilisation], puis les Ressources Humaines [Situation Démo & Sociale -> Gestion Financière / Sociale / Équipements].",
+        explainAr: 'الدرس مقسم إلى شقين متناظرين: 5 موارد طبيعية (الوضعية + العوامل ← التدبير التقني والقانوني والتحسيسي)، ثم الموارد البشرية (الوضعية الديمغرافية والاجتماعية ← التدبير المالي والاجتماعي والتجهيزي).',
+        sections: [
+          {
+            id: 'l2-nat1',
+            titleFr: 'A. Ressources naturelles : Eau et Sol',
+            titleAr: '1. الموارد الطبيعية: الماء والتربة',
+            hookFr: 'Eau : 73% au Nord-Ouest, 400 m³/hab (2020). Sol : 90% pauvre. Gestion = Technique + Juridique + Sensibilisation.',
+            hookAr: 'الماء: 73% بالشمال والغرب وتراجع حصة الفرد لـ 400 م³ (2020). التربة: 90% فقيرة. التدبير: تقني، قانوني، تحسيسي.',
+            blocks: [
+              {
+                headFr: 'Les ressources en eau',
+                headAr: 'الموارد المائية',
+                fr: [
+                  '<strong>État :</strong> faibles et inégalement réparties (73% au Nord-Ouest), part tombée à 400 m³/hab en 2020, fleuves souvent saisonniers. Causes : sécheresse, surexploitation, pollution, évaporation.',
+                  '<strong>Gestion :</strong> Technique (barrages, traitement, nappes, dessalement, ensemencement, dévasement, irrigation rationnelle) • Juridique (Conseil supérieur de l’eau 1981 + Loi sur l’eau) • Sensibilisation.'
+                ],
+                ar: [
+                  '<strong>الوضعية :</strong> موارد ضعيفة ومتفاوتة التوزيع (تتركز 73% بالمناطق الشمالية والغربية)، تراجع حصة الفرد إلى 400 م³ في 2020، أنهار موسمية. العوامل: الجفاف، الاستغلال المفرط، التلوث، التبخر.',
+                  '<strong>أساليب التدبير :</strong> تقنية (بناء السدود، معالجة المياه، التنقيب عن المياه الجوفية، التحلية، الاستمطار، إزالة التوحل، ترشيد الري) • قانونية (المجلس الأعلى للماء والمناخ 1981 + قانون الماء) • تحسيسية (التوعية).'
+                ]
+              },
+              {
+                headFr: 'Le sol',
+                headAr: 'التربة',
+                fr: [
+                  '<strong>État :</strong> 90% pauvre, faible surface arable (concentrée au Nord-Ouest et vallées), dégradation rapide. Causes : érosion, ravinement, désertification, labour excessif.',
+                  '<strong>Gestion :</strong> Technique (terrasses anti-érosion, rotation culturale, reboisement) • Sensibilisation des agriculteurs aux pratiques rationnelles.'
+                ],
+                ar: [
+                  '<strong>الوضعية :</strong> تربة فقيرة 90%، ضعف الأراضي الصالحة للزراعة (تتركز بالشمال والغرب ومجاري الأودية)، تدهور سريع. العوامل: التعرية، الانجراف، التصحر، الحرث المفرط.',
+                  '<strong>أساليب التدبير :</strong> تقنية (بناء المدرجات لمنع التعرية والانجراف + الدورة الزراعية + التشجير) • تحسيسية (توعية الفلاحين بالزراعة الرشيدة).'
+                ]
+              }
+            ]
+          },
+          {
+            id: 'l2-nat2',
+            titleFr: 'B. Ressources naturelles : Forêt, Mer, Mines & Énergie',
+            titleAr: '2. الموارد الطبيعية: الغابة، البحر، المعادن والطاقة',
+            hookFr: 'Chiffres clés : Forêt = 12% (-31 000 ha/an) • Côtes = 3 500 km • Phosphate = 75% des réserves mondiales.',
+            hookAr: 'أرقام للحفظ: الغابة 12% (تراجع 31 ألف هكتار/سنة) • السواحل 3500 كلم • الفوسفاط 75% من الاحتياطي العالمي.',
+            blocks: [
+              {
+                headFr: 'La forêt',
+                headAr: 'الغابة',
+                fr: [
+                  '<strong>État :</strong> couvre 12% (chêne vert, arganier, pin...), recul de 31 000 ha/an (défrichement, incendies, surpâturage, urbanisation).',
+                  '<strong>Gestion :</strong> Technique (reboisement, réserves naturelles) • Juridique (lois forestières) • Sensibilisation (campagnes + Journée nationale de la forêt).'
+                ],
+                ar: [
+                  '<strong>الوضعية :</strong> غطاء متنوع (البلوط الأخضر، الأركان، الصنوبر...) يغطي 12%، تراجع بـ 31.000 هكتار سنويا (الاجتثاث، الحرائق، الرعي الجائر والعمران).',
+                  '<strong>أساليب التدبير :</strong> تقنية (التشجير + المحميات) • قانونية (قوانين حماية الغابة) • تحسيسية (حملات التوعية + اليوم الوطني للغابة).'
+                ]
+              },
+              {
+                headFr: 'Les ressources maritimes',
+                headAr: 'الموارد البحرية',
+                fr: [
+                  '<strong>État :</strong> 3 500 km de côtes, richesses halieutiques variées mais recul de certains stocks (poulpe) dû à la surpêche, filets interdits et pollution.',
+                  '<strong>Gestion :</strong> Technique (repos biologique) • Juridique (INRH, réglementation, révision accords UE) • Sensibilisation.'
+                ],
+                ar: [
+                  '<strong>الوضعية :</strong> سواحل بطول 3500 كلم وثروة سمكية متنوعة مع تراجع مخزون بعض الأصناف كالأخطبوط بسبب الصيد المفرط والشباك الممنوعة والتلوث.',
+                  '<strong>أساليب التدبير :</strong> تقنية (الراحة البيولوجية ومنع الصيد الجائر) • قانونية (المعهد الوطني للبحث البحري + تنظيم الصيد + مراجعة اتفاقيات الاتحاد الأوروبي) • تحسيسية.'
+                ]
+              },
+              {
+                headFr: 'Ressources minières et énergétiques',
+                headAr: 'الموارد المعدنية والطاقية',
+                fr: [
+                  '<strong>État :</strong> richesse minière (75% des réserves mondiales de phosphate) mais faiblesse énergétique (coût d’importation élevé), épuisement et baisse de prix.',
+                  '<strong>Gestion :</strong> Technique (énergies renouvelables solaire/éolienne + transformation industrielle) • Juridique (protection légale) • Sensibilisation (rationalisation).'
+                ],
+                ar: [
+                  '<strong>الوضعية :</strong> ثروة معدنية مهمة (الفوسفاط 75% من احتياطي العالم) مقابل موارد طاقية ضعيفة (ارتفاع كلفة الاستيراد) مع استنزاف وتراجع أسعار بعض المعادن.',
+                  '<strong>أساليب التدبير :</strong> تقنية (طاقات بديلة ومتجددة شمسية وريحية + الصناعات التحويلية) • قانونية (الحماية القانونية) • تحسيسية (ترشيد الاستهلاك).'
+                ]
+              }
+            ]
+          },
+          {
+            id: 'l2-hum',
+            titleFr: 'C. Ressources humaines : Situation & Développement',
+            titleAr: '3. الموارد البشرية: الوضعية وأساليب تنميتها',
+            hookFr: 'Chiffres 2021–2024 : 36,828M hab, 62,8% urbanisation, IDH 0,682 (120e), chômage jeunes 24,8%. Gestion : INDH (18 mai 2005), Tayssir, AMO/CNSS.',
+            hookAr: 'أرقام 2021–2024: 36.828 مليون نسمة، التمدين 62.8%، IDH 0.682 (رتبة 120)، بطالة الشباب 24.8%. التدبير: المبادرة الوطنية 2005، تيسير، AMO/CNSS.',
+            blocks: [
+              {
+                headFr: 'Situation démographique et sociale',
+                headAr: 'وضعية الموارد البشرية (الديمغرافية والاجتماعية)',
+                fr: [
+                  '<strong>Démographie :</strong> passage de 11,6M (1960) à 36,828M hab (2024) ; > 65% en âge d’activité ; répartition déséquilibrée (littoral atlantique, plaines, grandes villes).',
+                  '<strong>Social :</strong> urbanisation à 62,8% (2024) • 1 médecin / ~1500 hab • analphabétisme rural/féminin • IDH : 120e (0,682 en 2023) • chômage jeunes 24,8% (2024) • pauvreté/vulnérabilité 16,2% • espérance de vie 71,4 ans (2021).'
+                ],
+                ar: [
+                  '<strong>التحولات الديمغرافية :</strong> الانتقال من 11.6 مليون (1960) إلى 36.828 مليون نسمة (2024)؛ أكثر من 65% في سن النشاط؛ توزيع غير متوازن (الساحل الأطلنتي، السهول، المدن الكبرى).',
+                  '<strong>الأوضاع الاجتماعية :</strong> التمدين 62.8% (2024) • 1 طبيب لكل 1500 نسمة • ارتفاع الأمية بالريف وعند النساء • IDH رتبة 120 (0.682 سنة 2023) • بطالة الشباب 24.8% (2024) • الفقر والهشاشة 16.2% • أمد الحياة 71.4 سنة (2021).'
+                ]
+              },
+              {
+                headFr: 'Méthodes de développement des ressources humaines',
+                headAr: 'أساليب تنمية الموارد البشرية',
+                fr: [
+                  '<strong>Financier/Éco :</strong> INDH (18 mai 2005), projets générateurs de revenus, auto-emploi, investissements, infrastructures dans les quartiers marginaux et villages.',
+                  '<strong>Social :</strong> alphabétisation, scolarisation (programme Tayssir), hausse du nombre de médecins, couverture médicale (AMO + CNSS + Tadamon), lutte contre l’habitat insalubre.',
+                  '<strong>Équipements & Stratégies :</strong> eau/électricité/routes rurales, écoles/centres de santé • Stratégie nationale de développement durable 2020 • Nouveau modèle de développement 2021.'
+                ],
+                ar: [
+                  '<strong>التدبير المالي والاقتصادي :</strong> إطلاق المبادرة الوطنية للتنمية البشرية 18 ماي 2005 • دعم المشاريع المدرة للدخل والتشغيل الذاتي • تشجيع الاستثمارات • تقوية البنيات التحتية بالأحياء الهامشية والقرى.',
+                  '<strong>التدبير الاجتماعي :</strong> محاربة الأمية • تعميم التمدرس (برنامج تيسير) • الرفع من عدد الأطباء • توسيع التغطية الصحية (AMO + CNSS + تضامن) • محاربة السكن غير اللائق.',
+                  '<strong>التجهيز والمشاريع :</strong> الماء والكهرباء والطرق، المدارس والمراكز الصحية بالقرى • الاستراتيجية الوطنية للتنمية المستدامة 2020 • النموذج التنموي الجديد 2021.'
+                ]
+              }
+            ]
+          }
+        ]
+      },
+
+      lesson3: {
+        id: 'lesson3',
+        numLabel: 'Leçon 3 • ذ. أحمد ايت اعلي',
+        titleFr: "Les grands choix de l'aménagement du territoire national",
+        titleAr: 'الاختيارات الكبرى لإعداد التراب الوطني',
+        introFr: "La politique d'aménagement du territoire national repose sur un ensemble de principes et de grandes orientations afin de faire face aux déséquilibres de l'espace marocain et de réaliser un développement intégré.",
+        introAr: 'تقوم سياسة إعداد التراب الوطني على مجموعة من المبادئ والتوجهات الكبرى قصد مواجهة الاختلالات التي يعرفها المجال المغربي وتحقيق تنمية مندمجة.',
+        explainFr: "L'idée clé : le Maroc a des régions riches et des régions marginalisées. L'État utilise l'Aménagement du territoire (إعداد التراب الوطني) pour rééquilibrer le pays.",
+        explainAr: 'الفكرة الأساسية: المغرب يعرف تفاوتا بين جهات محظوظة وأخرى مهمشة، لذا تعتمد الدولة سياسة إعداد التراب الوطني لتحقيق التوازن والتنمية المندمجة.',
+        sections: [
+          {
+            id: 'l3-def-prin',
+            titleFr: 'A. Définition & 4 Principes (U-D-E-P)',
+            titleAr: '1. مفهوم إعداد التراب الوطني ومبادئه الأربعة',
+            hookFr: 'Moule mémo « U-D-E-P » : Unité territoriale, Développement éco-social, Environnement, Participation des citoyens.',
+            hookAr: 'قالب الحفظ (و-ت-ب-إ): الوحدة الترابية، التنمية الاقتصادية والاجتماعية، البيئة، إشراك السكان.',
+            blocks: [
+              {
+                headFr: "Définition de l'aménagement du territoire",
+                headAr: 'مفهوم إعداد التراب الوطني',
+                fr: [
+                  "Politique publique visant à organiser l'espace et à réduire les disparités géographiques, afin de réaliser un développement global et intégré (économique, social et environnemental), via l'orientation et la répartition des équipements dans les différentes régions."
+                ],
+                ar: [
+                  'سياسة عمومية تهدف تنظيم المجال والتخفيف من التباينات الجغرافية، قصد تحقيق تنمية شاملة ومندمجة اقتصاديا واجتماعيا وبيئيا، من خلال توجيه وتوزيع التجهيزات في مختلف الجهات.'
+                ]
+              },
+              {
+                headFr: 'Les 4 principes directeurs',
+                headAr: 'مبادئ إعداد التراب الوطني (4 مبادئ)',
+                fr: [
+                  '<strong>1/ Unité territoriale :</strong> parachèvement de l’unité territoriale + solidarité entre espaces favorisés et pauvres.',
+                  '<strong>2/ Développement économique et social :</strong> priorité des ressources publiques aux zones défavorisées + recensement des besoins.',
+                  '<strong>3/ Préservation de l’environnement :</strong> changement de comportement du citoyen + cadre juridique de protection du patrimoine.',
+                  '<strong>4/ Participation à la gestion :</strong> consultation des citoyens sur leurs projets + égalité des chances dans la répartition spatiale.'
+                ],
+                ar: [
+                  '<strong>1/ تدعيم الوحدة الترابية :</strong> استكمال الوحدة الترابية + تحقيق التضامن بين المجالات المحظوظة والفقيرة.',
+                  '<strong>2/ التنمية الاقتصادية والاجتماعية :</strong> إعطاء الأولوية في توزيع الموارد العمومية للمناطق المعوزة + رصد حاجيات السكان.',
+                  '<strong>3/ المحافظة على البيئة :</strong> تغيير سلوك المواطن تجاه الوسط الطبيعي + وضع إطار قانوني لحماية التراث.',
+                  '<strong>4/ إشراك السكان في التسيير :</strong> استشارة المواطنين في تحديد مشاريعهم التنموية + العمل بمبدأ تكافؤ الفرص في توزيع المجال.'
+                ]
+              }
+            ]
+          },
+          {
+            id: 'l3-choix',
+            titleFr: 'B. Les 6 grands choix de la politique (3 + 3)',
+            titleAr: '2. الاختيارات الكبرى لسياسة إعداد التراب الوطني (6 اختيارات)',
+            hookFr: '2 blocs de 3 : (Foncier + Économie + Capital Humain) et (Ressources Naturelles + Politique Urbaine + Monde Rural).',
+            hookAr: 'مجموعتان من 3: (العقار + الاقتصاد + الموارد البشرية) و(الموارد الطبيعية + السياسة الحضرية + العالم القروي).',
+            blocks: [
+              {
+                headFr: 'Bloc 1 : Foncier, Économie & Ressources Humaines',
+                headAr: 'المجموعة 1: العقار، الاقتصاد والموارد البشرية',
+                fr: [
+                  '<strong>Résoudre le foncier :</strong> maîtriser le marché foncier urbain, créer de nouvelles villes, solutions à la structure foncière rurale.',
+                  '<strong>Mettre à niveau l’économie :</strong> améliorer les investissements, encourager l’industrie nationale, diversifier les activités en milieu rural.',
+                  '<strong>Mettre à niveau les ressources humaines :</strong> alphabétisation, qualification de la population, compétences des artisans/agriculteurs, généralisation et réforme de l’enseignement.'
+                ],
+                ar: [
+                  '<strong>حل إشكالية العقار :</strong> التحكم في السوق العقارية بالمدن، إتاحة مدن جديدة، إيجاد حلول للبنية العقارية بالوسط الريفي.',
+                  '<strong>تأهيل الاقتصاد الوطني :</strong> تحسين الاستثمارات، تشجيع الصناعة الوطنية، تنويع الأنشطة الاقتصادية بالعالم القروي.',
+                  '<strong>تأهيل الموارد البشرية :</strong> محو الأمية، تطوير وتأهيل السكان، تطوير مهارة الحرفيين والفلاحين، تعميم التعليم وإصلاح مناهجه.'
+                ]
+              },
+              {
+                headFr: 'Bloc 2 : Ressources Naturelles, Politique Urbaine & Monde Rural',
+                headAr: 'المجموعة 2: الموارد الطبيعية، السياسة الحضرية والعالم القروي',
+                fr: [
+                  '<strong>Gérer les ressources naturelles :</strong> rationaliser l’eau, protéger la forêt et le patrimoine culturel, intégrer l’éducation environnementale.',
+                  '<strong>Politique urbaine :</strong> traiter l’habitat insalubre, planification urbaine rigoureuse, atténuer les disparités régionales.',
+                  '<strong>Développer le monde rural :</strong> développer les campagnes et sources d’énergie, réduire les écarts villes/villages.'
+                ],
+                ar: [
+                  '<strong>تدبير الموارد الطبيعية :</strong> ترشيد استعمال الماء، حماية الغابة والتراث الثقافي، إدراج التربية البيئية في التعليم.',
+                  '<strong>السياسة الحضرية :</strong> معالجة السكن غير اللائق، التخطيط الحضري المحكم، التخفيف من التباينات الجهوية.',
+                  '<strong>تنمية العالم القروي :</strong> تنمية الأرياف ومصادر الطاقة، التخفيف من التفاوت بين المدن والقرى.'
+                ]
+              }
+            ]
+          },
+          {
+            id: 'l3-orientations-role',
+            titleFr: 'C. Les 7 orientations spatiales & Rôle urbain/rural (E-S-T)',
+            titleAr: '3. التوجهات المجالية (7) ودور إعداد التراب في تنمية المدن والأرياف',
+            hookFr: '7 zones du Nord au Sahara + même moule E-S-T (اقتصاديا - اجتماعيا - تجهيزيا) pour la ville et la campagne.',
+            hookAr: '7 مجالات جغرافية + نفس القالب الثلاثي (اقتصاديا - اجتماعيا - تجهيزيا) للمجال الحضري والريفي.',
+            blocks: [
+              {
+                headFr: 'Les 7 orientations spatiales',
+                headAr: 'التوجهات المجالية لإعداد التراب الوطني (7 مجالات)',
+                fr: [
+                  '<strong>Provinces du Nord et de l’Est :</strong> dimension euro-méditerranéenne et mise à niveau des frontières.',
+                  '<strong>Zones montagneuses :</strong> préserver les ressources naturelles et solidarité spatiale.',
+                  '<strong>Mer et littoral :</strong> ouverture extérieure et gestion des ressources marines.',
+                  '<strong>Zones sahariennes :</strong> gérer les espaces fragiles et intégration régionale.',
+                  '<strong>Périmètres irrigués :</strong> sécurité alimentaire et ouverture sur les marchés extérieurs.',
+                  '<strong>Zones bour :</strong> efficacité économique et équilibre spatial.',
+                  '<strong>Réseau urbain :</strong> mise à niveau urbaine et développement global.'
+                ],
+                ar: [
+                  '<strong>الأقاليم الشمالية والشرقية :</strong> تدعيم البعد الأورومتوسطي وتأهيل الحدود.',
+                  '<strong>المناطق الجبلية :</strong> المحافظة على الموارد الطبيعية وتحقيق التضامن المجالي.',
+                  '<strong>البحر والساحل :</strong> تعزيز الانفتاح على الخارج وتدبير الموارد البحرية.',
+                  '<strong>المناطق الصحراوية :</strong> تدبير المجالات الهشة والاندماج الجهوي.',
+                  '<strong>المدارات المسقية :</strong> تحقيق الأمن الغذائي والانفتاح على الأسواق الخارجية.',
+                  '<strong>المناطق البورية :</strong> تحقيق الفعالية الاقتصادية والتوازن المجالي.',
+                  '<strong>الشبكة الحضرية :</strong> تأهيل المجالات الحضرية وإقرار تنمية شاملة.'
+                ]
+              },
+              {
+                headFr: 'Rôle en milieu urbain et rural (Moule E-S-T)',
+                headAr: 'دور إعداد التراب في تنمية المجال الحضري والريفي',
+                fr: [
+                  '<strong>Milieu urbain :</strong> Éco (activités, industrie moderne, revaloriser l’informel, projets durables) • Social (habitat, lutte contre exclusion/analphabétisme, formation pro) • Équipements (code d’urbanisme, villes nouvelles, foncier).',
+                  '<strong>Milieu rural :</strong> Éco (terres agricoles ex: Sebou, revaloriser l’agriculteur, matériel moderne) • Social (développer les zones bour pour freiner l’exode rural) • Équipements (électricité, eau, routes, transports).'
+                ],
+                ar: [
+                  '<strong>المجال الحضري :</strong> اقتصاديا (دعم الأنشطة والصناعة العصرية ورد الاعتبار للصناعات غير المهيكلة ومشاريع مستدامة) • اجتماعيا (تحسين السكن ومحاربة الإقصاء والأمية ودعم التكوين المهني) • تجهيزيا (مدونة التعمير، المدن الجديدة، بنية عقارية).',
+                  '<strong>المجال الريفي :</strong> اقتصاديا (تنمية الأراضي الفلاحية كحوض سبو، رد الاعتبار للفلاح، تجهيزات حديثة) • اجتماعيا (تنمية مناطق البور للحد من الهجرة القروية) • تجهيزيا (مد القرى بالكهرباء والماء والطرق والمواصلات).'
+                ]
+              }
+            ]
+          }
+        ]
+      },
+
+      lesson4: {
+        id: 'lesson4',
+        numLabel: 'Leçon 4 • ذ. أحمد ايت اعلي',
+        titleFr: "Villes et campagnes : crise et formes d'intervention",
+        titleAr: 'المدن والأرياف: أزمة المدينة والريف وأشكال التدخل',
+        introFr: "Les villes et les campagnes au Maroc souffrent d'une crise aux manifestations multiples, que l'État s'efforce de traiter via les programmes d'aménagement urbain et rural.",
+        introAr: 'تعاني المدن والأرياف في المغرب من أزمة متعددة المظاهر، تعمل الدولة جاهدة على معالجتها عبر برامج التهيئة الحضرية والريفية.',
+        explainFr: "Cette leçon fonctionne en miroir : pour les Villes comme pour les Campagnes, on étudie 1) les manifestations de la crise, 2) les facteurs explicatifs, et 3) les formes d'intervention.",
+        explainAr: 'الدرس مبني على التناظر: ندرس في المدن كما في الأرياف: 1) مظاهر الأزمة، 2) العوامل المفسرة لها، 3) أشكال التدخل لمعالجتها.',
+        sections: [
+          {
+            id: 'l4-villes',
+            titleFr: 'A. Crise des villes : manifestations (E-S-T-B) & facteurs (3)',
+            titleAr: '1. مظاهر أزمة المدن المغربية والعوامل المفسرة لها',
+            hookFr: 'Moule E-S-T-B (4 axes) pour les manifestations + 3 facteurs (Organisationnels, Démographiques, Socio-économiques).',
+            hookAr: 'مظاهر الأزمة وفق قالب (اقتصاديا - اجتماعيا - تجهيزيا - بيئيا) + 3 عوامل: تنظيمية، ديمغرافية، سوسيو-اقتصادية.',
+            blocks: [
+              {
+                headFr: 'Manifestations de la crise urbaine (E-S-T-B)',
+                headAr: 'مظاهر أزمة المدن (E-S-T-B)',
+                fr: [
+                  '<strong>Économique :</strong> gonflement de l’informel + spéculation foncière + faible rendement urbain + absence de grandes entreprises motrices.',
+                  '<strong>Social :</strong> chômage + bidonvilles et habitat clandestin + pauvreté urbaine + exclusion sociale.',
+                  '<strong>Équipements :</strong> insuffisance des équipements + manque de services publics + crise du transport urbain.',
+                  '<strong>Environnement :</strong> déchets + pollution des grandes villes + manque d’espaces verts + dégradation des médinas.'
+                ],
+                ar: [
+                  '<strong>اقتصاديا :</strong> تضخم الاقتصاد غير المهيكل + تزايد حدة المضاربة العقارية + ضعف مردودية الاقتصاد الحضري + غياب مؤسسات كبيرة محركة للاقتصاد.',
+                  '<strong>اجتماعيا :</strong> انتشار البطالة + أحياء الصفيح والبناء العشوائي + اتساع دائرة الفقر الحضري + مظاهر الإقصاء الاجتماعي.',
+                  '<strong>تجهيزيا :</strong> عدم كفاية التجهيزات + قلة المرافق العمومية + أزمة النقل الحضري.',
+                  '<strong>بيئيا :</strong> مشكل النفايات + التلوث بالمدن الكبرى + قلة المساحات الخضراء + تدهور المدن العتيقة.'
+                ]
+              },
+              {
+                headFr: 'Facteurs explicatifs de la crise urbaine (3)',
+                headAr: 'العوامل المفسرة لأزمة المدن (3 عوامل)',
+                fr: [
+                  '<strong>Organisationnels :</strong> non-application des documents d’urbanisme + faible réponse aux besoins + multiplicité des intervenants.',
+                  '<strong>Démographiques :</strong> forte croissance naturelle + exode rural croissant + hausse du taux d’urbanisation.',
+                  '<strong>Socio-économiques :</strong> déséquilibre entre croissance économique et démographique → chômage, pauvreté, exclusion.'
+                ],
+                ar: [
+                  '<strong>عوامل تنظيمية :</strong> عدم تطبيق وثائق التعمير + ضعف الاستجابة لحاجيات السكان + تعدد المتدخلين في تدبير الشأن الحضري.',
+                  '<strong>عوامل ديمغرافية :</strong> ارتفاع التزايد الطبيعي + تزايد الهجرة القروية + ارتفاع نسبة التمدين.',
+                  '<strong>عوامل سوسيو اقتصادية :</strong> عدم التوازن بين النمو الاقتصادي والديمغرافي وبالتالي انتشار البطالة والفقر والإقصاء.'
+                ]
+              }
+            ]
+          },
+          {
+            id: 'l4-rural',
+            titleFr: 'B. Crise des campagnes : manifestations (E-S-T) & facteurs (4)',
+            titleAr: '2. مظاهر أزمة الأرياف المغربية والعوامل المفسرة لها',
+            hookFr: 'Moule E-S-T (3 axes, pas de B) + 4 facteurs (Historique, Naturel, Social, Organisationnel).',
+            hookAr: 'مظاهر الأزمة وفق قالب (اقتصاديا - اجتماعيا - تجهيزيا) + 4 عوامل: تاريخية، طبيعية، اجتماعية، تنظيمية.',
+            blocks: [
+              {
+                headFr: 'Manifestations de la crise rurale (E-S-T)',
+                headAr: 'مظاهر أزمة الأرياف (E-S-T)',
+                fr: [
+                  '<strong>Économique :</strong> faible rendement agricole + agriculture bour (pluviale) + manque de diversification + faible revenu individuel.',
+                  '<strong>Social :</strong> analphabétisme + faible scolarisation + faible encadrement médical + pauvreté + fort exode rural.',
+                  '<strong>Équipements :</strong> faible raccordement eau/électricité + réseau de transport faible + enclavement + habitat fragile.'
+                ],
+                ar: [
+                  '<strong>اقتصاديا :</strong> ضعف مردودية الإنتاج الفلاحي + انتشار الزراعات البورية + عدم تنوع الأنشطة الاقتصادية + ضعف الدخل الفردي.',
+                  '<strong>اجتماعيا :</strong> انتشار الأمية + ضعف نسبة التمدرس + ضعف التأطير الطبي + ارتفاع الفقر + تزايد الهجرة الريفية.',
+                  '<strong>تجهيزيا :</strong> ضعف الربط بالماء والكهرباء + ضعف شبكة المواصلات + عزلة العالم القروي + انتشار السكن الهش.'
+                ]
+              },
+              {
+                headFr: 'Facteurs explicatifs de la crise rurale (4)',
+                headAr: 'العوامل المفسرة لأزمة الأرياف (4 عوامل)',
+                fr: [
+                  '<strong>Historiques :</strong> liés à l’exploitation coloniale (transformation de terres agricoles en terres bour).',
+                  '<strong>Naturels :</strong> dégradation des ressources naturelles + changements climatiques.',
+                  '<strong>Sociaux :</strong> faible qualification de la main-d’œuvre + marginalisation + exode des jeunes + complexité foncière.',
+                  '<strong>Organisationnels :</strong> faiblesse des investissements ruraux par rapport aux villes + mauvaise gestion des communes rurales.'
+                ],
+                ar: [
+                  '<strong>تاريخية :</strong> مرتبطة بالاستغلال الاستعماري (تحول أراضي زراعية إلى أراضي بورية).',
+                  '<strong>طبيعية :</strong> تدهور الموارد الطبيعية + التغيرات المناخية.',
+                  '<strong>اجتماعية :</strong> ضعف تأهيل اليد العاملة + التهميش + هجرة الطاقة الشابة + تعقد البنية العقارية.',
+                  '<strong>تنظيمية :</strong> ضعف الاستثمارات بالريف مقارنة مع المدينة + سوء التدبير من قبل الجماعات القروية.'
+                ]
+              }
+            ]
+          },
+          {
+            id: 'l4-solutions',
+            titleFr: 'C. Formes d’intervention (Villes & Campagnes)',
+            titleAr: '3. أشكال التدخل لمعالجة أزمة المدن والأرياف',
+            hookFr: 'Villes : Sectorielles (E-S-T-B) + Aménagement urbain (Juridique, Institutionnel, Technique). Campagnes : Sectorielles (E-S-T) + Projets (DERRO, Sebou, Nord, 2020).',
+            hookAr: 'المدن: قطاعية (E-S-T-B) + تهيئة حضرية (قانونية، مؤسساتية، تقنية). الأرياف: قطاعية (E-S-T) + مشاريع كبرى (DERRO، سبو، الشمال، 2020).',
+            blocks: [
+              {
+                headFr: 'Traiter la crise des villes (Sectoriel + Aménagement urbain)',
+                headAr: 'معالجة أزمة المدن (التدخلات القطاعية + التهيئة الحضرية)',
+                fr: [
+                  '<strong>Sectorielles (E-S-T-B) :</strong> Éco (activités génératrices de revenus, zones industrielles, diplômés, coopératives) • Social (INDH 2005, Fonds Hassan II, lutte contre pauvreté, Villes sans bidonvilles) • Équipements (chantiers publics, gestion déléguée, privatisation transport) • Env (stations déchets, espaces verts, air).',
+                  '<strong>Aménagement urbain :</strong> Juridique (loi & code urbanisme 2005) • Institutionnel (INAU, Agences urbaines, Agence habitat insalubre) • Technique (documents d’urbanisme, schémas directeurs, plans d’aménagement et de zonage).'
+                ],
+                ar: [
+                  '<strong>التدخلات القطاعية (E-S-T-B) :</strong> اقتصاديا (الأنشطة الموفرة للدخل، مناطق صناعية، دعم حاملي الشهادات، تعاونيات) • اجتماعيا (INDH 2005، صندوق الحسن الثاني، محاربة الفقر، مدن بلا صفيح) • التجهيزات (أوراش عمومية، تدبير مفوض، خوصصة النقل) • بيئيا (معالجة النفايات، مساحات خضراء، مراقبة الهواء).',
+                  '<strong>تدابير التهيئة الحضرية :</strong> قانونية (قانون التعمير + مدونة 2005) • مؤسساتية (المعهد الوطني للتهيئة، الوكالات الحضرية، وكالة محاربة السكن غير اللائق) • تقنية (وثائق التعمير، التصاميم المديرية، تصاميم التهيئة والتنطيق).'
+                ]
+              },
+              {
+                headFr: 'Traiter la crise des campagnes (Sectoriel + Grands projets)',
+                headAr: 'معالجة أزمة الأرياف (التدخلات القطاعية + مشاريع التهيئة)',
+                fr: [
+                  '<strong>Sectorielles (E-S-T) :</strong> Éco (plan directeur terres bour, lutte désertification/sécheresse, investissement agricole) • Social (priorités sociales, INDH, proximité) • Équipements (eau/électricité rurales, Programme national des routes rurales).',
+                  '<strong>Projets d’aménagement rural :</strong> barrages + réforme investissement agricole + projets intégrés : <strong>DERRO</strong> (Rif occidental : désenclavement & érosion) • <strong>Bassin du Sebou</strong> (irrigation & emploi) • <strong>Provinces du Nord</strong> • <strong>Stratégie 2020</strong>.'
+                ],
+                ar: [
+                  '<strong>التدخلات القطاعية (E-S-T) :</strong> اقتصاديا (المخطط التوجيهي للأراضي البورية، مكافحة التصحر والجفاف، الاستثمار الفلاحي) • اجتماعيا (الأولويات الاجتماعية، INDH، القرب) • التجهيزات (الماء والكهرباء، البرنامج الوطني للطرق القروية).',
+                  '<strong>مشاريع التهيئة الريفية :</strong> بناء السدود وميثاق الاستثمار الفلاحي + مشاريع مندمجة: <strong>DERRO</strong> بالريف الغربي (فك العزلة ومحاربة التعرية) • <strong>حوض سبو</strong> (الرفع من المساحة المسقية والشغل) • <strong>أقاليم الشمال</strong> • <strong>استراتيجية 2020 للتنمية القروية</strong>.'
+                ]
+              }
+            ]
+          }
+        ],
+        conclusionFr: "Conclusion : Malgré les efforts déployés par l'État pour traiter la crise urbaine et rurale, l'espace marocain souffre encore de défis freinant son développement, comme d'autres pays du monde arabe confrontés au problème de l'eau et à la désertification.",
+        conclusionAr: 'خلاصة: رغم المجهودات المبذولة من طرف الدولة لمعالجة أزمة المدينة والريف، لازال المجال المغربي يعاني من تحديات تعيق تنميته كغيره من بلدان العالم العربي التي تعاني من مشكل الماء، وظاهرة التصحر. فكيف ذلك؟'
+      }
+    };
+
+    // =========================================================================
+    // 2. FLASHCARDS & QUIZ DATA
+    // =========================================================================
+    const FLASHCARDS = [
+      { id: 'fc1_1', lesson: 1, qAr: 'ما الفرق بين التنمية المستدامة والتنمية البشرية؟', qFr: 'Différence entre développement durable et développement humain ?', aAr: 'المستدامة: تراعي الأبعاد الاقتصادية والاجتماعية والبيئية وتلبي حاجيات الحاضر دون المساس بحاجيات المستقبل. | البشرية: تدعم قدرات الفرد لتحسين مستوى معيشته وأوضاعه الاجتماعية.', aFr: 'Durable : dimensions éco/sociale/env, besoins présents sans compromettre les générations futures. | Humain : renforcer les capacités de l’individu.' },
+      { id: 'fc1_2', lesson: 1, qAr: 'ما هي مكونات مؤشر التنمية البشرية (IDH) ومتى اعتمدته الأمم المتحدة؟', qFr: "Quelles sont les 3 composantes de l'IDH et son année d'adoption ?", aAr: 'اعتمدته الأمم المتحدة سنة 1990 ويقيس: 1) التعليم (تمدرس الصغار وأمية الكبار)  2) العيش (حصة الفرد من PIB: 100–40.000$)  3) الصحة (متوسط أمد الحياة: 25–85 سنة).', aFr: 'Adopté par l’ONU en 1990 : 1) Éducation  2) Niveau de vie (PIB/hab)  3) Santé (espérance de vie).' },
+      { id: 'fc1_3', lesson: 1, qAr: 'كيف ينقسم العالم حسب مؤشر IDH (دول الشمال ودول الجنوب)؟', qFr: "Comment l'IDH divise-t-il le monde (Nord vs Sud) ?", aAr: 'دول الشمال (IDH > 0,800): المتقدمة + الاشتراكية سابقا + الصناعية الجديدة. | دول الجنوب (متوسط 0,500–0,799 ومنخفض < 0,500): القوى الصاعدة + اقتصاد ريعي + في طريق النمو + الأقل نموا.', aFr: 'Nord (IDH > 0,800) : développés, ex-socialistes, NPI. | Sud (< 0,800) : émergents, rente, en développement, PMA.' },
+      { id: 'fc1_4', lesson: 1, qAr: 'ما هي النظريات الأربعة المفسرة للتفاوت التنموي؟', qFr: 'Quelles sont les 4 théories explicatives des écarts de développement ?', aAr: '1) التفسير الطبيعي (المناخ)  2) الليبرالي (عقليات محافظة وضعف الاستثمار والادخار)  3) الماركسي (الاستعمار)  4) الداخلي (سرعة النمو الديمغرافي وضعف الاقتصادي).', aFr: '1) Naturelle (climat)  2) Libérale (mentalités/épargne)  3) Marxiste (colonialisme)  4) Interne (démographie > économie).' },
+      { id: 'fc2_1', lesson: 2, qAr: 'ما وضعية الموارد المائية بالمغرب وأبرز أساليب تدبيرها؟', qFr: 'Situation des ressources en eau au Maroc et méthodes de gestion ?', aAr: '73% بالشمال والغرب، حصة الفرد 400 م³ (2020). التدبير: تقنيا (سدود، تحلية، ترشيد الري)، قانونيا (المجلس الأعلى للماء 1981 + قانون الماء)، تحسيسيا.', aFr: '73% au Nord-Ouest, 400 m³/hab (2020). Gestion : barrages/dessalement, Conseil supérieur 1981 + Loi sur l’eau, sensibilisation.' },
+      { id: 'fc2_2', lesson: 2, qAr: 'أعط أرقام كل من: التربة، الغابة، السواحل، والفوسفاط بالمغرب.', qFr: 'Chiffres clés : Sol, Forêt, Littoral, Phosphate au Maroc ?', aAr: 'التربة: 90% فقيرة | الغابة: تغطي 12% وتفقد 31.000 هكتار/سنة | السواحل: 3500 كلم | الفوسفاط: 75% من احتياطي العالم.', aFr: 'Sol : 90% pauvre | Forêt : 12% (-31 000 ha/an) | Littoral : 3 500 km | Phosphate : 75% des réserves mondiales.' },
+      { id: 'fc2_3', lesson: 2, qAr: 'ما هي أبرز مؤشرات وضعية الموارد البشرية (2021–2024)؟', qFr: 'Indicateurs clés des ressources humaines au Maroc (2021–2024) ?', aAr: 'السكان: 36.828 مليون (2024) • التمدين: 62.8% • IDH: 0.682 (رتبة 120 في 2023) • بطالة الشباب: 24.8% (2024) • الفقر والهشاشة: 16.2% • أمد الحياة: 71.4 سنة (2021).', aFr: '36,828M hab (2024) • Urbanisation : 62,8% • IDH : 0,682 (120e) • Chômage jeunes : 24,8% • Pauvreté : 16,2% • Vie : 71,4 ans.' },
+      { id: 'fc2_4', lesson: 2, qAr: 'اذكر أهم أساليب تنمية الموارد البشرية بالمغرب.', qFr: 'Principaux moyens de développement des ressources humaines au Maroc ?', aAr: 'المبادرة الوطنية للتنمية البشرية (18 ماي 2005) • برنامج تيسير • التغطية الصحية (AMO + CNSS + تضامن) • الاستراتيجية الوطنية للتنمية المستدامة 2020 • النموذج التنموي الجديد 2021.', aFr: 'INDH (18 mai 2005) • Programme Tayssir • Couverture médicale (AMO/CNSS/Tadamon) • Stratégie 2020 • Nouveau modèle 2021.' },
+      { id: 'fc3_1', lesson: 3, qAr: 'ما هو مفهوم إعداد التراب الوطني؟', qFr: "Qu'est-ce que l'aménagement du territoire national ?", aAr: 'سياسة عمومية تهدف تنظيم المجال والتخفيف من التباينات الجغرافية، لتحقيق تنمية شاملة ومندمجة (اقتصاديا، اجتماعيا، بيئيا) عبر توجيه وتوزيع التجهيزات في مختلف الجهات.', aFr: "Politique publique visant à organiser l'espace et réduire les disparités géographiques pour un développement global et intégré, via la répartition des équipements dans les régions." },
+      { id: 'fc3_2', lesson: 3, qAr: 'ما هي المبادئ الأربعة لإعداد التراب الوطني؟', qFr: "Quels sont les 4 principes de l'aménagement du territoire ?", aAr: '1) تدعيم الوحدة الترابية  2) التنمية الاقتصادية والاجتماعية  3) المحافظة على البيئة  4) إشراك السكان في التسيير.', aFr: "1) Unité territoriale  2) Développement économique et social  3) Préservation de l'environnement  4) Participation des habitants à la gestion." },
+      { id: 'fc3_3', lesson: 3, qAr: 'اذكر الاختيارات الكبرى الستة لإعداد التراب الوطني.', qFr: 'Citez les 6 grands choix de la politique d’aménagement du territoire.', aAr: 'حل إشكالية العقار • تأهيل الاقتصاد الوطني • تأهيل الموارد البشرية • تدبير الموارد الطبيعية • السياسة الحضرية • تنمية العالم القروي.', aFr: 'Foncier • Économie nationale • Ressources humaines • Ressources naturelles • Politique urbaine • Monde rural.' },
+      { id: 'fc3_4', lesson: 3, qAr: 'ما هو التوجه المجالي للمدارات المسقية والمناطق البورية؟', qFr: 'Orientation des périmètres irrigués vs zones bour ?', aAr: 'المدارات المسقية: تحقيق الأمن الغذائي والانفتاح على الأسواق الخارجية. | المناطق البورية: تحقيق الفعالية الاقتصادية والتوازن المجالي.', aFr: 'Irrigués : sécurité alimentaire et ouverture extérieure. | Bour : efficacité économique et équilibre spatial.' },
+      { id: 'fc3_5', lesson: 3, qAr: 'ما هو التوجه المجالي للمناطق الجبلية والمناطق الصحراوية؟', qFr: 'Orientation des zones montagneuses vs zones sahariennes ?', aAr: 'الجبلية: المحافظة على الموارد الطبيعية وتحقيق التضامن المجالي. | الصحراوية: تدبير المجالات الهشة والاندماج الجهوي.', aFr: 'Montagnes : préserver les ressources naturelles et solidarité spatiale. | Sahara : gérer les espaces fragiles et intégration régionale.' },
+      { id: 'fc4_1', lesson: 4, qAr: 'ما هي مظاهر أزمة المدن المغربية (قالب E-S-T-B)؟', qFr: 'Manifestations de la crise des villes (E-S-T-B) ?', aAr: 'اقتصاديا: تضخم الاقتصاد غير المهيكل والمضاربة العقارية. | اجتماعيا: البطالة وأحياء الصفيح والفقر. | تجهيزيا: نقص المرافق وأزمة النقل. | بيئيا: النفايات والتلوث وتدهور المدن العتيقة.', aFr: 'Éco : informel, spéculation foncière. | Social : chômage, bidonvilles, pauvreté. | Équip : manque de services, transport. | Env : déchets, pollution, médinas.' },
+      { id: 'fc4_2', lesson: 4, qAr: 'ما هي العوامل الثلاثة المفسرة لأزمة المدن؟', qFr: 'Quels sont les 3 facteurs expliquant la crise des villes ?', aAr: '1) تنظيمية (عدم تطبيق وثائق التعمير، تعدد المتدخلين)  2) ديمغرافية (التزايد الطبيعي، الهجرة القروية، التمدين)  3) سوسيو-اقتصادية (عدم التوازن بين النمو الاقتصادي والديمغرافي).', aFr: '1) Organisationnels (non-application des plans)  2) Démographiques (exode rural, urbanisation)  3) Socio-économiques (déséquilibre croissance éco/démo).' },
+      { id: 'fc4_3', lesson: 4, qAr: 'ما هي العوامل الأربعة المفسرة لأزمة الأرياف المغربية؟', qFr: 'Quels sont les 4 facteurs de la crise des campagnes ?', aAr: '1) تاريخية (الاستغلال الاستعماري)  2) طبيعية (تدهور الموارد والتغيرات المناخية)  3) اجتماعية (ضعف تأهيل اليد العاملة، التهميش، تعقد البنية العقارية)  4) تنظيمية (ضعف الاستثمارات وسوء التدبير).', aFr: '1) Historiques (colonisation)  2) Naturels (climat)  3) Sociaux (marginalisation, exode des jeunes, foncier)  4) Organisationnels (faibles investissements, gestion).' },
+      { id: 'fc4_4', lesson: 4, qAr: 'ما هي تدابير التهيئة الحضرية الثلاثة؟', qFr: "Quels sont les 3 volets de l'aménagement urbain ?", aAr: 'قانونية (قانون ومدونة التعمير 2005) • مؤسساتية (المعهد الوطني للتهيئة، الوكالات الحضرية، وكالة محاربة السكن غير اللائق) • تقنية (وثائق التعمير، التصاميم المديرية، تصاميم التهيئة والتنطيق).', aFr: 'Juridiques (Code urbanisme 2005) • Institutionnelles (INAU, Agences urbaines) • Techniques (Schémas directeurs, plans d’aménagement et de zonage).' },
+      { id: 'fc4_5', lesson: 4, qAr: 'ما هي مشاريع التهيئة الريفية الكبرى الأربعة؟', qFr: "Quels sont les 4 grands projets d'aménagement rural ?", aAr: '1) مشروع DERRO بالريف الغربي (فك العزلة ومحاربة التعرية)  2) مشروع حوض سبو (الرفع من المساحة المسقية)  3) مشروع تنمية أقاليم الشمال  4) استراتيجية 2020 للتنمية القروية.', aFr: '1) DERRO (Rif occidental : désenclavement & érosion)  2) Bassin du Sebou (irrigation & emploi)  3) Provinces du Nord  4) Stratégie 2020.' }
+    ];
+
+    const QUIZ_QUESTIONS = [
+      { id: 'q1_1', lesson: 1, qAr: 'أي مؤشر يدمج التعليم ومستوى العيش والصحة واعتمدته الأمم المتحدة منذ 1990؟', qFr: "Quel indicateur combine éducation, niveau de vie et santé depuis 1990 ?", options: [{ ar: 'الناتج الداخلي الإجمالي (PIB)', fr: 'Le PIB', correct: false }, { ar: 'مؤشر التنمية البشرية (IDH)', fr: "L'IDH (Indice de Développement Humain)", correct: true }, { ar: 'معدل الدخل الفردي (PIB/hab)', fr: 'Le PIB par habitant', correct: false }, { ar: 'الانتقال الديمغرافي', fr: 'La transition démographique', correct: false }], expAr: 'مؤشر التنمية البشرية (IDH) اعتمدته الأمم المتحدة سنة 1990 ويضم 3 مكونات: التعليم، العيش، والصحة.', expFr: 'L’IDH (ONU, 1990) combine 3 composantes : Éducation, Niveau de vie et Santé.' },
+      { id: 'q1_2', lesson: 1, qAr: 'أي نظرية تربط التفاوت التنموي بعوامل خارجية كالاستعمار؟', qFr: 'Quelle théorie relie les écarts de développement à des facteurs externes comme le colonialisme ?', options: [{ ar: 'التفسير الطبيعي', fr: 'Explication naturelle', correct: false }, { ar: 'التفسير الليبرالي', fr: 'Explication libérale', correct: false }, { ar: 'التفسير الماركسي', fr: 'Explication marxiste', correct: true }, { ar: 'التفسير الداخلي', fr: 'Explication interne', correct: false }], expAr: 'التفسير الماركسي يربط التفاوت بعوامل خارجية كالاستعمار، بينما الطبيعي يربطه بالمناخ.', expFr: 'L’explication marxiste relie les disparités au colonialisme (facteur externe).' },
+      { id: 'q1_3', lesson: 1, qAr: 'إلى أي فئة تنتمي «كوريا الجنوبية، تايوان، سنغافورة، وهونغ كونغ» حسب تقسيم الشمال؟', qFr: 'Dans le groupe du Nord, comment classe-t-on Corée du Sud, Taïwan, Singapour et Hong Kong ?', options: [{ ar: 'الدول الصناعية الجديدة', fr: 'Nouveaux Pays Industrialisés (NPI)', correct: true }, { ar: 'بلدان ذات اقتصاد ريعي', fr: 'Économies de rente', correct: false }, { ar: 'البلدان الأقل نموا', fr: 'Pays les moins avancés', correct: false }, { ar: 'دول اشتراكية تحولت لاقتصاد السوق', fr: 'Ex-pays socialistes', correct: false }], expAr: 'تسمى «الدول الصناعية الجديدة» وتصنف ضمن دول الشمال ذات IDH > 0,800.', expFr: 'Ce sont les Nouveaux Pays Industrialisés (الدول الصناعية الجديدة).' },
+      { id: 'q2_1', lesson: 2, qAr: 'كم تبلغ حصة المغرب من الاحتياطي العالمي للفوسفاط؟', qFr: 'Quelle part des réserves mondiales de phosphate le Maroc détient-il ?', options: [{ ar: '25%', fr: '25%', correct: false }, { ar: '50%', fr: '50%', correct: false }, { ar: '75%', fr: '75%', correct: true }, { ar: '90%', fr: '90%', correct: false }], expAr: 'يتوفر المغرب على 75% من الاحتياطي العالمي للفوسفاط، مقابل ضعف في الموارد الطاقية.', expFr: 'Le Maroc détient 75 % des réserves mondiales de phosphate.' },
+      { id: 'q2_2', lesson: 2, qAr: 'أي نسبة تمثل تركز الموارد المائية بالمناطق الشمالية والغربية، وتراجع حصة الفرد سنة 2020؟', qFr: 'Concentration de l’eau au Nord-Ouest et dotation par habitant en 2020 ?', options: [{ ar: '73% و 400 م³ للفرد', fr: '73 % et 400 m³/hab', correct: true }, { ar: '50% و 1000 م³ للفرد', fr: '50 % et 1000 m³/hab', correct: false }, { ar: '90% و 700 م³ للفرد', fr: '90 % et 700 m³/hab', correct: false }, { ar: '12% و 3100 م³ للفرد', fr: '12 % et 3100 m³/hab', correct: false }], expAr: 'تتركز 73% من المياه بالشمال والغرب وتراجعت حصة الفرد إلى 400 م³ سنة 2020.', expFr: '73 % de l’eau se concentre au Nord-Ouest et la part par habitant est tombée à 400 m³ en 2020.' },
+      { id: 'q2_3', lesson: 2, qAr: 'ما هي رتبة المغرب في مؤشر التنمية البشرية سنة 2023 ومعدله؟', qFr: "Quel est le rang et l'indice IDH du Maroc en 2023 ?", options: [{ ar: 'الرتبة 85 بمعدل 0.750', fr: '85e avec 0,750', correct: false }, { ar: 'الرتبة 120 بمعدل 0.682', fr: '120e avec 0,682', correct: true }, { ar: 'الرتبة 150 بمعدل 0.450', fr: '150e avec 0,450', correct: false }, { ar: 'الرتبة 60 بمعدل 0.810', fr: '60e avec 0,810', correct: false }], expAr: 'احتل المغرب الرتبة 120 عالميا سنة 2023 بمعدل 0.682.', expFr: 'Le Maroc est classé 120e mondial en 2023 avec un IDH de 0,682.' },
+      { id: 'q3_1', lesson: 3, qAr: 'أي من الاختيارات التالية ينتمي إلى «مبادئ إعداد التراب الوطني»؟', qFr: "Lequel de ces éléments est un PRINCIPE de l'aménagement du territoire ?", options: [{ ar: 'إشراك السكان في التسيير', fr: 'Participation des habitants à la gestion', correct: true }, { ar: 'إحداث مدن بلا صفيح', fr: 'Programme Villes sans bidonvilles', correct: false }, { ar: 'مشروع حوض سبو', fr: 'Projet du bassin du Sebou', correct: false }, { ar: 'المضاربة العقارية', fr: 'Spéculation foncière', correct: false }], expAr: 'المبادئ الأربعة هي: تدعيم الوحدة الترابية، التنمية الاقتصادية والاجتماعية، المحافظة على البيئة، وإشراك السكان في التسيير.', expFr: 'Les 4 principes sont : Unité territoriale, Développement éco-social, Environnement et Participation des habitants.' },
+      { id: 'q3_2', lesson: 3, qAr: 'ما هو التوجه المجالي الخاص بـ «المدارات المسقية»؟', qFr: 'Quelle est la mission spatiale des « périmètres irrigués » (المدارات المسقية) ?', options: [{ ar: 'تدعيم البعد الأورومتوسطي', fr: 'Renforcer la dimension euro-méditerranéenne', correct: false }, { ar: 'تحقيق الأمن الغذائي والانفتاح على الأسواق الخارجية', fr: "Sécurité alimentaire et ouverture sur les marchés extérieurs", correct: true }, { ar: 'تدبير المجالات الهشة والاندماج الجهوي', fr: 'Gérer les espaces fragiles et intégration régionale', correct: false }, { ar: 'تعزيز الانفتاح البحري', fr: 'Renforcer l’ouverture maritime', correct: false }], expAr: 'المدارات المسقية تهدف لتحقيق الأمن الغذائي والانفتاح على الأسواق الخارجية.', expFr: 'Les périmètres irrigués visent la sécurité alimentaire et l’ouverture sur les marchés extérieurs.' },
+      { id: 'q3_3', lesson: 3, qAr: '«ترشيد استعمال الماء وحماية الغابة وإدراج التربية البيئية» يندرج ضمن الاختيار الكبير:', qFr: 'Rationaliser l’eau, protéger la forêt et intégrer l’éducation environnementale relève du choix majeur :', options: [{ ar: 'تأهيل الاقتصاد الوطني', fr: 'Mise à niveau économique', correct: false }, { ar: 'تدبير الموارد الطبيعية', fr: 'Gestion des ressources naturelles', correct: true }, { ar: 'حل إشكالية العقار', fr: 'Problématique du foncier', correct: false }, { ar: 'السياسة الحضرية', fr: 'Politique urbaine', correct: false }], expAr: 'ترشيد الماء وحماية الغابة والتراث الثقافي والتربية البيئية هي عناصر «تدبير الموارد الطبيعية».', expFr: 'Eau, forêt, patrimoine culturel et éducation environnementale appartiennent à « تدبير الموارد الطبيعية ».' },
+      { id: 'q4_1', lesson: 4, qAr: 'أي مظهر من مظاهر الأزمة ينفرد به «المجال الحضري» ولا يوجد في جدول أزمة الأرياف؟', qFr: 'Quel axe de crise apparaît dans la crise URBAINE mais PAS dans le tableau de la crise rurale ?', options: [{ ar: 'المظهر الاقتصادي', fr: 'Axe économique', correct: false }, { ar: 'المظهر الاجتماعي', fr: 'Axe social', correct: false }, { ar: 'المظهر البيئي (النفايات، التلوث، المدن العتيقة)', fr: 'Axe environnemental (déchets, pollution, médinas)', correct: true }, { ar: 'المظهر التجهيزي', fr: 'Axe équipements', correct: false }], expAr: 'أزمة المدن تتبع قالب E-S-T-B (4 محاور بما فيها البيئي)، بينما أزمة الأرياف تتبع قالب E-S-T (3 محاور فقط).', expFr: 'La crise urbaine suit E-S-T-B (avec Environnement), alors que la crise rurale suit E-S-T.' },
+      { id: 'q4_2', lesson: 4, qAr: 'ما هو الهدف الرئيسي لمشروع التنمية الاقتصادية للريف الغربي (DERRO)؟', qFr: 'Quel est l’objectif principal du projet DERRO (Rif occidental) ?', options: [{ ar: 'إحداث مساحات خضراء بالمدن الكبرى', fr: 'Créer des espaces verts en ville', correct: false }, { ar: 'فك العزلة والتهميش عن الريف ومحاربة مشكل التعرية', fr: 'Désenclaver le Rif, lutter contre la marginalisation et l’érosion', correct: true }, { ar: 'إصدار تصاميم التنطيق', fr: 'Émettre les plans de zonage', correct: false }, { ar: 'خوصصة النقل الحضري', fr: 'Privatiser le transport urbain', correct: false }], expAr: 'مشروع DERRO يهدف لفك العزلة والتهميش عن الريف ومحاربة مشكل التعرية.', expFr: 'DERRO vise à désenclaver le Rif occidental et à lutter contre la marginalisation et l’érosion.' },
+      { id: 'q4_3', lesson: 4, qAr: 'تصاميم التهيئة وتصاميم التنطيق والتصاميم المديرية تنتمي إلى:', qFr: 'Les plans d’aménagement, de zonage et schémas directeurs appartiennent aux :', options: [{ ar: 'التدابير القانونية', fr: 'Mesures juridiques', correct: false }, { ar: 'التدابير المؤسساتية', fr: 'Mesures institutionnelles', correct: false }, { ar: 'التدابير التقنية للتهيئة الحضرية', fr: "Mesures techniques de l'aménagement urbain", correct: true }, { ar: 'التدخلات البيئية', fr: 'Interventions environnementales', correct: false }], expAr: 'وثائق التعمير، التصاميم المديرية، تصاميم التهيئة والتنطيق هي «تدابير تقنية» للتهيئة الحضرية.', expFr: 'Ce sont les mesures techniques (تدابير تقنية) de l’aménagement urbain.' }
+    ];
+
+    // =========================================================================
+    // 3. STATE & HELPERS
+    // =========================================================================
+    const state = {
+      lang: 'both',
+      tab: 'lesson1',
+      recallMode: false,
+      searchQuery: '',
+      fcFilter: 'all',
+      fcIndex: 0,
+      fcFlipped: false,
+      fcMastered: new Set(),
+      fcOrder: FLASHCARDS.map((_, i) => i),
+      quizFilter: 'all',
+      quizIndex: 0,
+      quizSelected: null,
+      quizScore: 0,
+      quizFinished: false
+    };
+
+    try {
+      const saved = localStorage.getItem('geo1bac_mastered');
+      if (saved) state.fcMastered = new Set(JSON.parse(saved));
+    } catch (e) {}
+
+    function saveMastered() {
+      try { localStorage.setItem('geo1bac_mastered', JSON.stringify([...state.fcMastered])); } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.style.display = 'block';
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { el.style.display = 'none'; }, 2400);
+    }
+
+    function escapeRegExp(s) {
+      return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+
+    function hl(text) {
+      if (!state.searchQuery) return text;
+      const re = new RegExp(`(${escapeRegExp(state.searchQuery)})`, 'gi');
+      // Avoid replacing inside HTML tags
+      return text.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, txt) => tag ? tag : txt.replace(re, '<mark class="highlight-match">$1</mark>'));
+    }
+
+    // =========================================================================
+    // 4. RENDERERS
+    // =========================================================================
+    function render() {
+      document.body.classList.remove('mode-both', 'mode-fr', 'mode-ar');
+      document.body.classList.add('mode-' + state.lang);
+
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === state.lang));
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === state.tab));
+
+      const root = document.getElementById('app-view');
+      if (LESSONS[state.tab]) {
+        root.innerHTML = renderLesson(LESSONS[state.tab]);
+      } else if (state.tab === 'moules') {
+        root.innerHTML = renderMoules();
+      } else if (state.tab === 'flashcards') {
+        root.innerHTML = renderFlashcards();
+      } else if (state.tab === 'quiz') {
+        root.innerHTML = renderQuiz();
+      }
+    }
+
+    function renderLesson(lesson) {
+      const blurCls = state.recallMode ? 'recall-blur' : '';
+      const q = state.searchQuery.toLowerCase();
+
+      return `
+        <div class="lesson-hero">
+          <div class="lesson-hero-top">
+            <div>
+              <div class="lesson-num">${lesson.numLabel}</div>
+              <div class="lesson-title-fr">${lesson.titleFr}</div>
+              <div class="lesson-title-ar ar-title">${lesson.titleAr}</div>
+            </div>
+            <div class="hero-actions">
+              <button data-action="toggle-recall" class="btn-outline ${state.recallMode ? 'active' : ''}">
+                ${state.recallMode ? '👁️ Mode Rappel ON' : '👁️ Mode Rappel (Flouter)'}
+              </button>
+            </div>
+          </div>
+
+          <div class="idea-grid">
+            <div class="col-fr">
+              <div class="idea-label">Introduction officielle (FR)</div>
+              <p class="${blurCls}" data-action="reveal-blur">${hl(lesson.introFr)}</p>
+            </div>
+            <div class="col-ar ar">
+              <div class="idea-label">مقدمة الدرس الرسمية (عربي)</div>
+              <p class="${blurCls}" data-action="reveal-blur">${hl(lesson.introAr)}</p>
+            </div>
+          </div>
+
+          <div class="explain-banner">
+            <div class="col-fr"><strong>💡 L'idée clé :</strong> ${hl(lesson.explainFr)}</div>
+            <div class="col-ar ar"><strong>💡 الفكرة الأساسية :</strong> ${hl(lesson.explainAr)}</div>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          ${lesson.sections.map(sec => {
+            const visibleBlocks = sec.blocks.filter(b => {
+              if (!q) return true;
+              const txt = (sec.titleFr + sec.titleAr + b.headFr + b.headAr + b.fr.join(' ') + b.ar.join(' ')).toLowerCase();
+              return txt.includes(q);
+            });
+            if (visibleBlocks.length === 0) return '';
+            return `
+              <div class="card">
+                <div class="card-title-row">
+                  <div class="card-title-fr">${hl(sec.titleFr)}</div>
+                  <div class="card-title-ar ar">${hl(sec.titleAr)}</div>
+                </div>
+                <div class="card-hook">
+                  <div class="col-fr">🧠 ${hl(sec.hookFr)}</div>
+                  <div class="col-ar ar">🧠 ${hl(sec.hookAr)}</div>
+                </div>
+                ${visibleBlocks.map(b => `
+                  <div class="subblock">
+                    <div class="subblock-head">
+                      <span class="subblock-head-fr">${hl(b.headFr)}</span>
+                      <span class="subblock-head-ar ar">${hl(b.headAr)}</span>
+                    </div>
+                    <div class="bilingual-split ${blurCls}" data-action="reveal-blur">
+                      <div class="col-fr">
+                        <ul class="clean-list">
+                          ${b.fr.map(item => `<li>${hl(item)}</li>`).join('')}
+                        </ul>
+                      </div>
+                      <div class="col-ar ar">
+                        <ul class="clean-list">
+                          ${b.ar.map(item => `<li>${hl(item)}</li>`).join('')}
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            `;
+          }).join('')}
+        </div>
+
+        ${lesson.conclusionFr ? `
+          <div class="trap-box" style="background: var(--accent-primary-soft); border-color: rgba(20,83,73,0.25); border-left-color: var(--accent-primary);">
+            <div class="trap-title" style="color: var(--accent-primary);">📌 Conclusion officielle — خلاصة الدرس</div>
+            <div class="bilingual-split ${blurCls}" data-action="reveal-blur">
+              <div class="col-fr"><p>${hl(lesson.conclusionFr)}</p></div>
+              <div class="col-ar ar"><p>${hl(lesson.conclusionAr)}</p></div>
+            </div>
+          </div>
+        ` : ''}
+      `;
+    }
+
+    function renderMoules() {
+      return `
+        <div class="lesson-hero">
+          <div class="lesson-num">Méthode &amp; Mémorisation • الدروس 1 إلى 4</div>
+          <div class="lesson-title-fr">Les Moules Mentaux — Retenir les 4 leçons sans par-cœur aveugle</div>
+          <div class="lesson-title-ar ar-title">القوالب الذهنية لتسهيل حفظ الدروس الأربعة</div>
+        </div>
+
+        <!-- Chain Moule 1 & 2 -->
+        <div class="chain-box">
+          <div class="box-header">
+            <h3>🔗 Moules des Leçons 1 &amp; 2 — قوالب درسي التنمية والموارد</h3>
+          </div>
+          <div class="chain-steps">
+            <div class="chain-step">
+              <div>
+                <span class="step-tag">Leçon 1 • Moule « 1 - 7 - 2 - 4 »</span>
+                <p><strong>1 Concept :</strong> évolution radicale (+ Durable &amp; Humain) → <strong>7 Approches</strong> → <strong>2 Indicateurs</strong> (PIB : 4 groupes / IDH 1990 : 3 composantes → Nord &gt;0,800 vs Sud &lt;0,800) → <strong>4 Théories</strong> (Naturelle, Libérale, Marxiste, Interne).</p>
+              </div>
+              <div class="chain-arrow">➜</div>
+              <div class="ar">
+                <span class="step-tag">الدرس 1 • قالب « 1 - 7 - 2 - 4 »</span>
+                <p><strong>1 مفهوم :</strong> التطور الجذري (+ المستدامة والبشرية) ← <strong>7 مقاربات</strong> ← <strong>2 مؤشرات</strong> (PIB: 4 فئات / IDH 1990: التعليم، العيش، الصحة ← الشمال مقابل الجنوب) ← <strong>4 نظريات</strong> (طبيعي، ليبرالي، ماركسي، داخلي).</p>
+              </div>
+            </div>
+            <div class="chain-connector-down">▼ PUIS • ثُمَّ ▼</div>
+            <div class="chain-step">
+              <div>
+                <span class="step-tag">Leçon 2 • Moule « 5 Ressources × 3 Gestions »</span>
+                <p><strong>Eau, Sol, Forêt, Mer, Mines/Énergie :</strong> même structure [État + Facteurs → Gestion <strong>Technique + Juridique + Sensibilisation</strong>]. Chiffres : Eau 73% / 400 m³, Sol 90%, Forêt 12% (-31k ha), Côtes 3500 km, Phosphate 75%. Humain : Démo/Social → Financier (INDH 2005) + Social (Tayssir, AMO/CNSS) + Équipements.</p>
+              </div>
+              <div class="chain-arrow">➜</div>
+              <div class="ar">
+                <span class="step-tag">الدرس 2 • قالب « 5 موارد × 3 أساليب تدبير »</span>
+                <p><strong>الماء، التربة، الغابة، البحر، المعادن والطاقة :</strong> نفس البنية [الوضعية + العوامل ← تدبير <strong>تقني + قانوني + تحسيسي</strong>]. الأرقام: الماء 73% / 400م³، التربة 90%، الغابة 12%، البحر 3500 كلم، الفوسفاط 75%. البشري: ديمغرافيا/اجتماعيا ← مالي (2005) + اجتماعي (تيسير، التغطية) + تجهيزي.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- E-S-T-B Table -->
+        <div class="chain-box">
+          <div class="box-header">
+            <h3>📊 Moule Universel des Leçons 3 &amp; 4 : « E - S - T - B » (اقتصاديا - اجتماعيا - تجهيزيا - بيئيا)</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Axe / المحور</th>
+                  <th>Rôle Aménagement (Leçon 3)</th>
+                  <th>Crise des Villes (Leçon 4)</th>
+                  <th>Crise des Campagnes (Leçon 4)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>E • اقتصاديا</strong></td>
+                  <td>Industrie moderne + informel (ville) / Sebou + matériel (rural)</td>
+                  <td>Informel + spéculation foncière + faible rendement</td>
+                  <td>Faible rendement + agriculture bour + faible revenu</td>
+                </tr>
+                <tr>
+                  <td><strong>S • اجتماعيا</strong></td>
+                  <td>Logement, formation pro (ville) / freiner exode rural (rural)</td>
+                  <td>Chômage + bidonvilles + pauvreté + exclusion</td>
+                  <td>Analphabétisme + faible scolarisation/médecine + exode</td>
+                </tr>
+                <tr>
+                  <td><strong>T • تجهيزيا</strong></td>
+                  <td>Code urbanisme, villes nouvelles (ville) / eau, élec, routes (rural)</td>
+                  <td>Manque d’équipements &amp; services + crise transport</td>
+                  <td>Faible eau/élec + enclavement + habitat fragile</td>
+                </tr>
+                <tr>
+                  <td><strong>B • بيئيا</strong></td>
+                  <td>Inclus dans les choix (الموارد الطبيعية)</td>
+                  <td>Déchets + pollution + manque espaces verts + médinas</td>
+                  <td><em>Pas de colonne B (3 axes seulement)</em></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Leçon 3 & 4 Moules -->
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-title-row">
+              <div class="card-title-fr">Moule Leçon 3 (4 - 6 - 7) &amp; Leçon 4 (Causes → Solutions)</div>
+              <div class="card-title-ar ar">قالب الدرس 3 (4 - 6 - 7) والدرس 4 (الأسباب ← التدخلات)</div>
+            </div>
+            <div class="bilingual-split">
+              <div class="col-fr">
+                <ul class="clean-list">
+                  <li><strong>Leçon 3 — 4 Principes (U-D-E-P) :</strong> Unité, Développement, Environnement, Participation.</li>
+                  <li><strong>Leçon 3 — 6 Choix (3+3) :</strong> (Foncier, Éco, Humain) + (Nature, Ville, Rural).</li>
+                  <li><strong>Leçon 3 — 7 Orientations :</strong> Nord/Est, Montagnes, Mer, Sahara, Irrigués, Bour, Réseau urbain.</li>
+                  <li><strong>Leçon 4 — Villes :</strong> 3 Causes (Org, Démo, Socio-éco) → Sectorielles (E-S-T-B) + Aménagement urbain (Juridique, Institutionnel, Technique).</li>
+                  <li><strong>Leçon 4 — Campagnes :</strong> 4 Causes (Hist, Nat, Soc, Org) → Sectorielles (E-S-T) + Projets (DERRO, Sebou, Nord, 2020).</li>
+                </ul>
+              </div>
+              <div class="col-ar ar">
+                <ul class="clean-list">
+                  <li><strong>الدرس 3 — 4 مبادئ (و-ت-ب-إ) :</strong> الوحدة الترابية، التنمية، البيئة، إشراك السكان.</li>
+                  <li><strong>الدرس 3 — 6 اختيارات (3+3) :</strong> (العقار، الاقتصاد، البشر) + (الطبيعة، المدينة، القرية).</li>
+                  <li><strong>الدرس 3 — 7 توجهات :</strong> الشمال/الشرق، الجبال، البحر، الصحراء، المسقية، البورية، الشبكة الحضرية.</li>
+                  <li><strong>الدرس 4 — المدن :</strong> 3 عوامل (تنظيمية، ديمغرافية، سوسيو-اقتصادية) ← قطاعية (E-S-T-B) + تهيئة حضرية (قانونية، مؤسساتية، تقنية).</li>
+                  <li><strong>الدرس 4 — الأرياف :</strong> 4 عوامل (تاريخية، طبيعية، اجتماعية، تنظيمية) ← قطاعية (E-S-T) + مشاريع (DERRO، سبو، الشمال، 2020).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function getFilteredFlashcards() {
+      return state.fcOrder.map(i => FLASHCARDS[i]).filter(c => state.fcFilter === 'all' || c.lesson === state.fcFilter);
+    }
+
+    function renderFlashcards() {
+      const cards = getFilteredFlashcards();
+      if (state.fcIndex >= cards.length) state.fcIndex = 0;
+      const card = cards[state.fcIndex];
+      const masteredCount = cards.filter(c => state.fcMastered.has(c.id)).length;
+      const isMastered = state.fcMastered.has(card.id);
+      const pct = Math.round(((state.fcIndex + 1) / cards.length) * 100);
+
+      return `
+        <div class="fc-wrap">
+          <div class="fc-controls">
+            <div class="filter-row">
+              <button data-action="fc-filter" data-val="all" class="filter-pill ${state.fcFilter === 'all' ? 'active' : ''}">Tout (${FLASHCARDS.length})</button>
+              <button data-action="fc-filter" data-val="1" class="filter-pill ${state.fcFilter === 1 ? 'active' : ''}">1. التنمية</button>
+              <button data-action="fc-filter" data-val="2" class="filter-pill ${state.fcFilter === 2 ? 'active' : ''}">2. الموارد</button>
+              <button data-action="fc-filter" data-val="3" class="filter-pill ${state.fcFilter === 3 ? 'active' : ''}">3. التراب</button>
+              <button data-action="fc-filter" data-val="4" class="filter-pill ${state.fcFilter === 4 ? 'active' : ''}">4. المدن</button>
+            </div>
+            <div style="display:flex; gap:0.5rem; align-items:center;">
+              <span class="date-pill" style="background:var(--accent-primary-soft); color:var(--accent-primary); border-color:rgba(20,83,73,0.25);">
+                ${masteredCount} / ${cards.length} maîtrisées
+              </span>
+              <button data-action="fc-shuffle" class="btn-outline" title="Mélanger">🔀 Mélanger</button>
+            </div>
+          </div>
+
+          <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+
+          <div class="perspective-1000">
+            <div data-action="fc-flip" class="fc-card ${state.fcFlipped ? 'flipped' : ''}">
+              <div class="fc-face fc-front ${isMastered ? 'mastered' : ''}">
+                <div class="fc-meta">
+                  <span>Carte ${state.fcIndex + 1} / ${cards.length} • Leçon ${card.lesson}</span>
+                  <span style="color:var(--accent-primary);">↻ Cliquer pour retourner</span>
+                </div>
+                <div style="margin:auto 0; padding:1rem 0;">
+                  ${state.lang !== 'fr' ? `<div class="ar" style="font-size:1.2rem; font-weight:700; margin-bottom:0.6rem;">${card.qAr}</div>` : ''}
+                  ${state.lang !== 'ar' ? `<div style="font-size:0.98rem; color:var(--ink-secondary);">${card.qFr}</div>` : ''}
+                </div>
+                <div style="text-align:center; font-size:0.76rem; color:var(--ink-muted);">Espace = retourner • ← / → = naviguer</div>
+              </div>
+
+              <div class="fc-face fc-back">
+                <div class="fc-meta">
+                  <span>Réponse officielle • الجواب</span>
+                  <span>Leçon ${card.lesson}</span>
+                </div>
+                <div style="margin:auto 0; padding:1rem 0;">
+                  ${state.lang !== 'fr' ? `<div class="ar" style="font-size:1.08rem; font-weight:700;">${card.aAr}</div>` : ''}
+                  ${state.lang === 'both' ? `<hr style="border:none; border-top:1px dashed rgba(255,255,255,0.25); margin:0.75rem 0;">` : ''}
+                  ${state.lang !== 'ar' ? `<div style="font-size:0.95rem; color:#d1fae5;">${card.aFr}</div>` : ''}
+                </div>
+                <div style="text-align:center; font-size:0.76rem; color:#a7f3d0;">Cliquer pour revoir la question</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fc-actions">
+            <button data-action="fc-prev" class="btn-outline">← Précédent</button>
+            <button data-action="fc-master" data-id="${card.id}" class="${isMastered ? 'btn-outline active' : 'btn-primary'}">
+              ${isMastered ? '✓ Maîtrisée' : 'Marquer maîtrisée'}
+            </button>
+            <button data-action="fc-next" class="btn-outline">Suivant →</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function getFilteredQuiz() {
+      return QUIZ_QUESTIONS.filter(q => state.quizFilter === 'all' || q.lesson === state.quizFilter);
+    }
+
+    function renderQuiz() {
+      const qs = getFilteredQuiz();
+      if (state.quizFinished) {
+        const pct = Math.round((state.quizScore / qs.length) * 100);
+        return `
+          <div class="quiz-wrap">
+            <div class="quiz-card" style="text-align:center; padding:2.25rem;">
+              <div style="font-size:2.4rem; margin-bottom:0.5rem;">🏆</div>
+              <h2 style="font-size:1.5rem; font-weight:800; margin-bottom:0.4rem;">Résultat : ${state.quizScore} / ${qs.length} (${pct}%)</h2>
+              <p style="color:var(--ink-secondary); margin-bottom:1.25rem;">
+                ${pct >= 80 ? 'ممتاز! أنت جاهز للفرض.' : pct >= 50 ? 'جيد، راجع القوالب والبطاقات لترسيخ التفاصيل.' : 'تحتاج لمراجعة الدروس عبر القوالب الذهنية وبطاقات الحفظ.'}
+              </p>
+              <div style="display:flex; justify-content:center; gap:0.75rem; flex-wrap:wrap;">
+                <button data-action="quiz-restart" class="btn-primary">Recommencer le Quiz</button>
+                <button data-action="go-moules" class="btn-outline">Revoir les Moules</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      const q = qs[state.quizIndex];
+      const answered = state.quizSelected !== null;
+
+      return `
+        <div class="quiz-wrap">
+          <div class="fc-controls">
+            <div class="filter-row">
+              <button data-action="quiz-filter" data-val="all" class="filter-pill ${state.quizFilter === 'all' ? 'active' : ''}">Tout</button>
+              <button data-action="quiz-filter" data-val="1" class="filter-pill ${state.quizFilter === 1 ? 'active' : ''}">1. التنمية</button>
+              <button data-action="quiz-filter" data-val="2" class="filter-pill ${state.quizFilter === 2 ? 'active' : ''}">2. الموارد</button>
+              <button data-action="quiz-filter" data-val="3" class="filter-pill ${state.quizFilter === 3 ? 'active' : ''}">3. التراب</button>
+              <button data-action="quiz-filter" data-val="4" class="filter-pill ${state.quizFilter === 4 ? 'active' : ''}">4. المدن</button>
+            </div>
+            <div style="font-size:0.82rem; font-weight:700; color:var(--ink-secondary);">
+              Question ${state.quizIndex + 1} / ${qs.length} • Score : <span style="color:var(--accent-primary);">${state.quizScore}</span>
+            </div>
+          </div>
+
+          <div class="quiz-card">
+            <div style="border-bottom:1px solid var(--border-light); padding-bottom:0.85rem; margin-bottom:1rem;">
+              ${state.lang !== 'fr' ? `<div class="ar" style="font-size:1.12rem; font-weight:700; color:var(--accent-primary); margin-bottom:0.35rem;">${q.qAr}</div>` : ''}
+              ${state.lang !== 'ar' ? `<div style="font-size:0.96rem; font-weight:700;">${q.qFr}</div>` : ''}
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:0.65rem;">
+              ${q.options.map((opt, idx) => {
+                let cls = 'quiz-opt';
+                if (answered) {
+                  if (opt.correct) cls += ' correct';
+                  else if (state.quizSelected === idx) cls += ' wrong';
+                }
+                return `
+                  <button data-action="quiz-answer" data-idx="${idx}" ${answered ? 'disabled' : ''} class="${cls}">
+                    ${state.lang !== 'fr' ? `<div class="ar" style="font-weight:700;">${opt.ar}</div>` : ''}
+                    ${state.lang !== 'ar' ? `<div style="font-size:0.86rem; color:var(--ink-secondary);">${opt.fr}</div>` : ''}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            ${answered ? `
+              <div class="quiz-exp">
+                <div style="font-size:0.75rem; font-weight:800; text-transform:uppercase; color:var(--accent-ocean); margin-bottom:0.4rem;">Explication • الشرح</div>
+                ${state.lang !== 'fr' ? `<div class="ar" style="font-size:0.95rem; margin-bottom:0.35rem;">${q.expAr}</div>` : ''}
+                ${state.lang !== 'ar' ? `<div style="font-size:0.88rem; color:var(--ink-secondary);">${q.expFr}</div>` : ''}
+                <div style="display:flex; justify-content:flex-end; margin-top:0.85rem;">
+                  <button data-action="quiz-next" class="btn-primary">
+                    ${state.quizIndex + 1 < qs.length ? 'Question suivante →' : 'Voir le résultat →'}
+                  </button>
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 5. EVENTS
+    // =========================================================================
+    document.addEventListener('click', (e) => {
+      const langBtn = e.target.closest('.lang-btn');
+      if (langBtn) { state.lang = langBtn.dataset.lang; render(); return; }
+
+      const navBtn = e.target.closest('.nav-btn');
+      if (navBtn) { state.tab = navBtn.dataset.tab; render(); window.scrollTo({ top: 140, behavior: 'smooth' }); return; }
+
+      const actionEl = e.target.closest('[data-action]');
+      if (!actionEl) return;
+      const action = actionEl.dataset.action;
+
+      if (action === 'toggle-recall') {
+        state.recallMode = !state.recallMode;
+        showToast(state.recallMode ? 'Mode Rappel activé : clique sur un bloc pour révéler.' : 'Mode Rappel désactivé.');
+        render();
+      } else if (action === 'reveal-blur') {
+        if (state.recallMode) actionEl.classList.toggle('revealed');
+      } else if (action === 'fc-flip') {
+        state.fcFlipped = !state.fcFlipped; render();
+      } else if (action === 'fc-next') {
+        state.fcIndex = (state.fcIndex + 1) % getFilteredFlashcards().length;
+        state.fcFlipped = false; render();
+      } else if (action === 'fc-prev') {
+        const len = getFilteredFlashcards().length;
+        state.fcIndex = (state.fcIndex - 1 + len) % len;
+        state.fcFlipped = false; render();
+      } else if (action === 'fc-filter') {
+        const v = actionEl.dataset.val;
+        state.fcFilter = v === 'all' ? 'all' : Number(v);
+        state.fcIndex = 0; state.fcFlipped = false; render();
+      } else if (action === 'fc-shuffle') {
+        for (let i = state.fcOrder.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [state.fcOrder[i], state.fcOrder[j]] = [state.fcOrder[j], state.fcOrder[i]];
+        }
+        state.fcIndex = 0; state.fcFlipped = false; showToast('Cartes mélangées !'); render();
+      } else if (action === 'fc-master') {
+        const id = actionEl.dataset.id;
+        if (state.fcMastered.has(id)) state.fcMastered.delete(id);
+        else state.fcMastered.add(id);
+        saveMastered(); render();
+      } else if (action === 'quiz-filter') {
+        const v = actionEl.dataset.val;
+        state.quizFilter = v === 'all' ? 'all' : Number(v);
+        state.quizIndex = 0; state.quizSelected = null; state.quizScore = 0; state.quizFinished = false; render();
+      } else if (action === 'quiz-answer') {
+        if (state.quizSelected !== null) return;
+        const idx = Number(actionEl.dataset.idx);
+        state.quizSelected = idx;
+        if (getFilteredQuiz()[state.quizIndex].options[idx].correct) state.quizScore++;
+        render();
+      } else if (action === 'quiz-next') {
+        const qs = getFilteredQuiz();
+        if (state.quizIndex + 1 < qs.length) { state.quizIndex++; state.quizSelected = null; }
+        else { state.quizFinished = true; }
+        render();
+      } else if (action === 'quiz-restart') {
+        state.quizIndex = 0; state.quizSelected = null; state.quizScore = 0; state.quizFinished = false; render();
+      } else if (action === 'go-moules') {
+        state.tab = 'moules'; render();
+      }
+    });
+
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      state.searchQuery = e.target.value.trim();
+      render();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (state.tab !== 'flashcards' || document.activeElement === document.getElementById('searchInput')) return;
+      if (e.code === 'Space') { e.preventDefault(); state.fcFlipped = !state.fcFlipped; render(); }
+      else if (e.code === 'ArrowRight') { state.fcIndex = (state.fcIndex + 1) % getFilteredFlashcards().length; state.fcFlipped = false; render(); }
+      else if (e.code === 'ArrowLeft') { const len = getFilteredFlashcards().length; state.fcIndex = (state.fcIndex - 1 + len) % len; state.fcFlipped = false; render(); }
+    });
+
+    window.onload = () => render();
+  </script>
+</body>
+</html>
