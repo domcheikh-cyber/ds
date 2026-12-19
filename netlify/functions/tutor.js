@@ -29,15 +29,37 @@ exports.handler = async (event) => {
   }
 
   try {
-    const { message, subject = "Histoire-Géographie", history = [] } = JSON.parse(event.body || "{}");
+    const {
+      message,
+      subject = "Histoire-Géographie",
+      history = [],
+      lessonContext = "",
+    } = JSON.parse(event.body || "{}");
+
     if (!message || typeof message !== "string") {
       return { statusCode: 400, body: JSON.stringify({ error: "Message manquant" }) };
     }
 
-    const systemPrompt = `Tu es un tuteur pédagogique pour un élève de 1ère Bac Sciences Mathématiques au Maroc sur le thème : ${subject}. Réponds en français clair, structuré et concis.`;
-    const formattedHistory = history
-      .map((item) => `${item.role === "model" ? "Tuteur" : "Élève"}: ${String(item.text || "")}`)
-      .join("\n");
+    const cleanContext = typeof lessonContext === "string"
+      ? lessonContext.replace(/\s+/g, " ").trim().slice(0, 12000)
+      : "";
+
+    const systemPrompt = [
+      `Tu es un tuteur pédagogique pour un élève de 1ère Bac Sciences Mathématiques au Maroc sur le thème : ${subject}. Réponds en français clair, structuré et concis.`,
+      cleanContext
+        ? `Appuie-toi en priorité sur les résumés de cours suivants (ce sont les fiches de l'élève) :\n"""\n${cleanContext}\n"""`
+        : "",
+    ]
+      .filter(Boolean)
+      .join("\n\n");
+
+    const formattedHistory = Array.isArray(history)
+      ? history
+          .slice(-8)
+          .map((item) => `${item?.role === "model" ? "Tuteur" : "Élève"}: ${String(item?.text || "")}`)
+          .join("\n")
+      : "";
+
     const promptText = formattedHistory ? `${formattedHistory}\nÉlève: ${message}` : message;
 
     const res = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
@@ -63,17 +85,12 @@ exports.handler = async (event) => {
       };
     }
 
-    // Extraction prioritaire sur steps (Interactions API) puis reste de l'objet
-    const texts = extractTexts(data.steps);
-    let reply = texts.join("\n").trim();
-
+    let reply = extractTexts(data.steps).join("\n").trim();
     if (!reply) {
-      const fallbackTexts = extractTexts(data);
-      reply = fallbackTexts.join("\n").trim();
+      reply = extractTexts(data).join("\n").trim();
     }
 
     if (!reply) {
-      // Aperçu compact des types de steps pour savoir quoi cibler si ça reste vide
       const stepSummary = Array.isArray(data.steps)
         ? data.steps.map((s) => s?.type || Object.keys(s || {}).join("/")).join(", ")
         : "aucun";
