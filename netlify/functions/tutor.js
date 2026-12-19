@@ -9,14 +9,11 @@ function extractTexts(node, out = []) {
     return out;
   }
   if (typeof node === "object") {
-    if (typeof node.text === "string" && node.text.trim()) {
-      out.push(node.text);
+    if (typeof node.text === "string" && node.text.trim()) out.push(node.text);
+    if (typeof node.content === "string" && node.content.trim()) out.push(node.content);
+    for (const key of ["steps", "outputs", "output", "content", "parts", "candidates", "delta", "message"]) {
+      if (node[key]) extractTexts(node[key], out);
     }
-    if (node.outputs) extractTexts(node.outputs, out);
-    if (node.output) extractTexts(node.output, out);
-    if (node.content) extractTexts(node.content, out);
-    if (node.parts) extractTexts(node.parts, out);
-    if (node.candidates) extractTexts(node.candidates, out);
   }
   return out;
 }
@@ -66,15 +63,25 @@ exports.handler = async (event) => {
       };
     }
 
-    const texts = extractTexts(data);
-    const reply = texts.join("\n").trim();
+    // Extraction prioritaire sur steps (Interactions API) puis reste de l'objet
+    const texts = extractTexts(data.steps);
+    let reply = texts.join("\n").trim();
 
     if (!reply) {
+      const fallbackTexts = extractTexts(data);
+      reply = fallbackTexts.join("\n").trim();
+    }
+
+    if (!reply) {
+      // Aperçu compact des types de steps pour savoir quoi cibler si ça reste vide
+      const stepSummary = Array.isArray(data.steps)
+        ? data.steps.map((s) => s?.type || Object.keys(s || {}).join("/")).join(", ")
+        : "aucun";
       return {
         statusCode: 200,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          reply: `Réponse vide (status=${data.status || "inconnu"}). Clés reçues : ${Object.keys(data).join(", ")}`,
+          reply: `Toujours vide (status=${data.status}). Types de steps : ${stepSummary}`,
         }),
       };
     }
